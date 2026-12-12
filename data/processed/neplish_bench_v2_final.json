@@ -1,0 +1,2092 @@
+{
+  "metadata": {
+    "version": "v2",
+    "n_sentences": 100,
+    "n_raters": 6,
+    "fleiss_kappa": 0.4536,
+    "observed_agreement_pct": 64.87,
+    "author_majority_agreement": 80,
+    "engaged_core_size": 80,
+    "notes": "All 6 raters are genuine native Nepali speakers. No spam filtering needed."
+  },
+  "sentences": [
+    {
+      "sentence_id": "CHAT_001",
+      "text": "Hijo ko football match kasto babbal thyo yaar, last second ma goal handiyo!",
+      "domain": "casual_chat",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "neutral",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 5,
+        "neutral": 1
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CHAT_002",
+      "text": "Kasto jhur weather aaja ta, katai niskinai man chaina.",
+      "domain": "casual_chat",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "neutral",
+        "negative",
+        "neutral",
+        "neutral",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 3,
+        "neutral": 3
+      },
+      "majority_label": "negative",
+      "confidence": "medium",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CHAT_003",
+      "text": "Bholi college paxi k cha ta plan bro? Chiya khana jane hoina?",
+      "domain": "casual_chat",
+      "author_label": "neutral",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "neutral",
+        "positive",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "positive": 3,
+        "neutral": 3
+      },
+      "majority_label": "positive",
+      "confidence": "medium",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "CHAT_004",
+      "text": "Tero kura sunera haso uthyo malai, kasto hawa kura gareko budo.",
+      "domain": "casual_chat",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "negative",
+        "neutral",
+        "neutral",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 4,
+        "neutral": 2
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CHAT_005",
+      "text": "Congratulations bro! Dherai khusi lagyo tero success dekhera, party chaiyo hai.",
+      "domain": "casual_chat",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 6
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CHAT_006",
+      "text": "Aaja bihana bata light aune jane garera dimag kharab gari sakyo.",
+      "domain": "casual_chat",
+      "author_label": "negative",
+      "rater_labels": [
+        "neutral",
+        "negative",
+        "negative",
+        "negative",
+        "positive",
+        "negative"
+      ],
+      "vote_counts": {
+        "neutral": 1,
+        "negative": 4,
+        "positive": 1
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CHAT_007",
+      "text": "Weekend ma Mustang tira ghumna jane sochdai chu, best route kasto hola?",
+      "domain": "casual_chat",
+      "author_label": "neutral",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "positive",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "positive": 2,
+        "neutral": 4
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CHAT_008",
+      "text": "Yo naya movie herna gako, paisa ra time duitai khera gayo, slow pacing thyo.",
+      "domain": "casual_chat",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "negative",
+        "negative",
+        "negative",
+        "neutral",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 5,
+        "neutral": 1
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CHAT_009",
+      "text": "Kasto ramro photo khicheko yaar, lighting ekdum natural raixa.",
+      "domain": "casual_chat",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "neutral",
+        "neutral",
+        "positive",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 3,
+        "neutral": 3
+      },
+      "majority_label": "positive",
+      "confidence": "medium",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CHAT_010",
+      "text": "Ghar bata hostel sarnu parla jasto cha, daily travel dherai thakaune bhayo.",
+      "domain": "casual_chat",
+      "author_label": "neutral",
+      "rater_labels": [
+        "negative",
+        "positive",
+        "neutral",
+        "neutral",
+        "positive",
+        "neutral"
+      ],
+      "vote_counts": {
+        "negative": 1,
+        "positive": 2,
+        "neutral": 3
+      },
+      "majority_label": "neutral",
+      "confidence": "medium",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CHAT_011",
+      "text": "Khai malai ta kei thaha chaina, aafai bujh na ekchoti gayera.",
+      "domain": "casual_chat",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "positive",
+        "neutral",
+        "neutral",
+        "neutral",
+        "negative"
+      ],
+      "vote_counts": {
+        "neutral": 4,
+        "positive": 1,
+        "negative": 1
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CHAT_012",
+      "text": "Euta solid gaming laptop recommend gara na under 1 lakh, mainly coding ko lagi pani.",
+      "domain": "casual_chat",
+      "author_label": "neutral",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "positive": 3,
+        "neutral": 3
+      },
+      "majority_label": "positive",
+      "confidence": "medium",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "CHAT_013",
+      "text": "Tyo restaurant ko momo ta ekdum overrated thyo, jhol momo ma taste nai chaina.",
+      "domain": "casual_chat",
+      "author_label": "negative",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "negative"
+      ],
+      "vote_counts": {
+        "neutral": 5,
+        "negative": 1
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "CHAT_014",
+      "text": "Aaja ko exam ta expect gare bhanda dherai sajilo aayo, sabai question milaye jasto cha.",
+      "domain": "casual_chat",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 6
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CHAT_015",
+      "text": "Sadhai traffic jam le garda 15 minute ko bato ma 1 ghanta lagcha, kasto saharo ho yo.",
+      "domain": "casual_chat",
+      "author_label": "negative",
+      "rater_labels": [
+        "neutral",
+        "negative",
+        "negative",
+        "negative",
+        "neutral",
+        "negative"
+      ],
+      "vote_counts": {
+        "neutral": 2,
+        "negative": 4
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CHAT_016",
+      "text": "Chiya khana jane bhaye 5:30 tira pasal agadi bhetau hai ta.",
+      "domain": "casual_chat",
+      "author_label": "neutral",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "positive",
+        "positive",
+        "positive",
+        "neutral"
+      ],
+      "vote_counts": {
+        "positive": 4,
+        "neutral": 2
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "CHAT_017",
+      "text": "Bhai tero presentation babbal bhayo aaja, confidence ekdum top notch thyo.",
+      "domain": "casual_chat",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "neutral",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 5,
+        "neutral": 1
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CHAT_018",
+      "text": "Ratbhari sutnai sakina garmi le garda, fan le pani tatotato hawa matra falxa.",
+      "domain": "casual_chat",
+      "author_label": "negative",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "negative",
+        "neutral",
+        "positive",
+        "negative"
+      ],
+      "vote_counts": {
+        "neutral": 3,
+        "negative": 2,
+        "positive": 1
+      },
+      "majority_label": "neutral",
+      "confidence": "medium",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "CHAT_019",
+      "text": "Bhaneko bela ma kasaile reply gardaina, sabai aafnai dhun ma chan.",
+      "domain": "casual_chat",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 2,
+        "neutral": 4
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "CHAT_020",
+      "text": "Sasto ma ramro acoustic guitar kata paucha Kathmandu ma?",
+      "domain": "casual_chat",
+      "author_label": "neutral",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "neutral",
+        "neutral",
+        "positive",
+        "neutral"
+      ],
+      "vote_counts": {
+        "positive": 2,
+        "neutral": 4
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CHAT_021",
+      "text": "Mero sathi le naya bike kinecha, ride ma jane plan bandai cha aaba.",
+      "domain": "casual_chat",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 5,
+        "neutral": 1
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CHAT_022",
+      "text": "Kasto bore bhairacha aaja ta, kunai ramro anime suggest gara na guys.",
+      "domain": "casual_chat",
+      "author_label": "neutral",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "neutral",
+        "positive",
+        "positive",
+        "neutral"
+      ],
+      "vote_counts": {
+        "positive": 3,
+        "neutral": 3
+      },
+      "majority_label": "positive",
+      "confidence": "medium",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "CHAT_023",
+      "text": "Tyo naya coffee shop ko ambiance ekdum aesthetic cha, photo khichna perfect.",
+      "domain": "casual_chat",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "neutral",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 5,
+        "neutral": 1
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CHAT_024",
+      "text": "Kati dherai assignment deko ho sem start huna sath, rest garne time nai bhayena.",
+      "domain": "casual_chat",
+      "author_label": "negative",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "negative",
+        "negative",
+        "neutral",
+        "negative"
+      ],
+      "vote_counts": {
+        "neutral": 3,
+        "negative": 3
+      },
+      "majority_label": "neutral",
+      "confidence": "medium",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "CHAT_025",
+      "text": "Aaja sanjha tira football khelnu parcha, dherai din bhayo ground nagako.",
+      "domain": "casual_chat",
+      "author_label": "neutral",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "positive": 4,
+        "neutral": 2
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "ECOM_001",
+      "text": "Yo hoodie ko cloth quality ekdum premium cha, size perfectly fit bhayo.",
+      "domain": "ecommerce",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 6
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_002",
+      "text": "Photo ma dekheko bhanda real ma ekdum cheap plastic material raixa, don't buy.",
+      "domain": "ecommerce",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "negative",
+        "negative",
+        "neutral",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 5,
+        "neutral": 1
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_003",
+      "text": "Delivery 2 din vitra aai pugyo, packaging ni safe thyo.",
+      "domain": "ecommerce",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 6
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_004",
+      "text": "Size change garna milcha ki mildaina? Mero lagi ali thulo bhayo.",
+      "domain": "ecommerce",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 6
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_005",
+      "text": "Price herda thikai cha, regular daily use ko lagi best option.",
+      "domain": "ecommerce",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "neutral",
+        "positive",
+        "neutral",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 3,
+        "neutral": 3
+      },
+      "majority_label": "positive",
+      "confidence": "medium",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_006",
+      "text": "Totally duplicate product pathaidiyo, original brand ko seal nai broken thyo.",
+      "domain": "ecommerce",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "negative",
+        "negative",
+        "negative",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 6
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_007",
+      "text": "Sound quality ta babbal cha bass heavy geet haru sunna ko lagi.",
+      "domain": "ecommerce",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "negative",
+        "neutral",
+        "neutral",
+        "neutral",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 2,
+        "negative": 1,
+        "neutral": 3
+      },
+      "majority_label": "neutral",
+      "confidence": "medium",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "ECOM_008",
+      "text": "11.11 sale ma order gareko 15 din bhayo aaja samma dispatch nai bhayeko chaina.",
+      "domain": "ecommerce",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "negative",
+        "positive",
+        "negative",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 5,
+        "positive": 1
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_009",
+      "text": "Seller ekdum genuine raixa, question sodheko 5 minute vitra clarify gardiyo.",
+      "domain": "ecommerce",
+      "author_label": "positive",
+      "rater_labels": [
+        "neutral",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ],
+      "vote_counts": {
+        "neutral": 1,
+        "positive": 5
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_010",
+      "text": "Warranty card ma stamp nai chaina, future ma claim kasari garne?",
+      "domain": "ecommerce",
+      "author_label": "negative",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "negative",
+        "neutral",
+        "negative",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 4,
+        "negative": 2
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "ECOM_011",
+      "text": "Cash on delivery available cha ki online payment compulsory ho?",
+      "domain": "ecommerce",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "positive",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 5,
+        "positive": 1
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_012",
+      "text": "Mero address ma delivery charge kati lagcha hola Pokhara ko lagi?",
+      "domain": "ecommerce",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 6
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_013",
+      "text": "Return process garera paisa refund auna kati time lagcha normally?",
+      "domain": "ecommerce",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 6
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_014",
+      "text": "Box open garera herda screen ma scratch thyo, replacement request haleko chu.",
+      "domain": "ecommerce",
+      "author_label": "negative",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 6
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "ECOM_015",
+      "text": "Overpriced lagyo malai, New Road ko shop ma yo bhanda 500 sasto ma paucha.",
+      "domain": "ecommerce",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "negative",
+        "negative",
+        "neutral",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 5,
+        "neutral": 1
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_016",
+      "text": "Color exactly picture ma jasto thyo tei aayo, finish ekdum clean cha.",
+      "domain": "ecommerce",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 6
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_017",
+      "text": "Battery backup ekdum poor raixa, 2 ghanta mai drain huncha.",
+      "domain": "ecommerce",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "neutral",
+        "negative",
+        "negative",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 5,
+        "neutral": 1
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_018",
+      "text": "Kati din vitra exchange garna sakincha policy anusar?",
+      "domain": "ecommerce",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "positive",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 5,
+        "positive": 1
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_019",
+      "text": "Item genuine hoina bhane return garera 100% money back paucha?",
+      "domain": "ecommerce",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "positive",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 5,
+        "positive": 1
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_020",
+      "text": "Fabric ekdum soft cha, winter season ko lagi perfect buy bhayo.",
+      "domain": "ecommerce",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 6
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_021",
+      "text": "Customer service le order status update garna 3 din lagayo, very irresponsible.",
+      "domain": "ecommerce",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "negative",
+        "negative",
+        "negative",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 6
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_022",
+      "text": "Packaging double bubble wrap garera pathako raixa, damage hune chance nai thena.",
+      "domain": "ecommerce",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 6
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_023",
+      "text": "Same model online ma 1200 cha, offline ma 1500 bhancha, worth it cha.",
+      "domain": "ecommerce",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "positive",
+        "neutral",
+        "neutral",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 3,
+        "neutral": 3
+      },
+      "majority_label": "positive",
+      "confidence": "medium",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_024",
+      "text": "Tyo shoes ko sole ek hapta mai ukkiyo, build quality ekdum poor.",
+      "domain": "ecommerce",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "positive",
+        "negative",
+        "negative",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 5,
+        "positive": 1
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "ECOM_025",
+      "text": "Voucher code apply garna mildaina raixa aaja, technical glitch ho ki expired bhayeko?",
+      "domain": "ecommerce",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "negative",
+        "negative",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 4,
+        "negative": 2
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_001",
+      "text": "Mero bank account bata paisa katisakyo tara ride booking cancel bhayo, refund kaile aauchha?",
+      "domain": "customer_support",
+      "author_label": "negative",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "negative",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 5,
+        "negative": 1
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "CS_002",
+      "text": "Customer service agent le ekdum politely help garnu bhayo, problem 10 minutes ma solve bhayo.",
+      "domain": "customer_support",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 6
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_003",
+      "text": "ATM card block bhayo bhane unblock garna branch nai aaunu parcha ki mobile banking bata milcha?",
+      "domain": "customer_support",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "positive",
+        "neutral",
+        "neutral",
+        "positive",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 4,
+        "positive": 2
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_004",
+      "text": "Internet 3 din dekhi slow chalirahecha, call garda pani kasaile respond gardaina.",
+      "domain": "customer_support",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "negative",
+        "negative",
+        "neutral",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 5,
+        "neutral": 1
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_005",
+      "text": "Lalitpur area ma delivery available cha ki out of valley matra ho?",
+      "domain": "customer_support",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 6
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_006",
+      "text": "Rider le app ko bhanda extra 100 maagyo, complain register kasari garne?",
+      "domain": "customer_support",
+      "author_label": "negative",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "negative",
+        "negative",
+        "negative",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 3,
+        "negative": 3
+      },
+      "majority_label": "neutral",
+      "confidence": "medium",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "CS_007",
+      "text": "KYC update garna form submit gareko 1 week bhayo, aaja samma verify bhayeko chaina.",
+      "domain": "customer_support",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "neutral",
+        "negative",
+        "neutral",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 4,
+        "neutral": 2
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_008",
+      "text": "Mobile banking password reset garna OTP nai aaudaina, server issue ho?",
+      "domain": "customer_support",
+      "author_label": "negative",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 6
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "CS_009",
+      "text": "Fiber wire break bhayeko thyo, technician le aayera 1 ghanta ma naya jodi diyo, thanks!",
+      "domain": "customer_support",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 6
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_010",
+      "text": "Transaction fail bhayo tara account bata balance katti bhayo, reversal kaile huncha?",
+      "domain": "customer_support",
+      "author_label": "negative",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "negative",
+        "negative",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 4,
+        "negative": 2
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "CS_011",
+      "text": "Pathao car book gareko 20 minute samma rider aafnai thau ma basirakhyo, move nai garena.",
+      "domain": "customer_support",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "negative",
+        "negative",
+        "neutral",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 5,
+        "neutral": 1
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_012",
+      "text": "New router setup garna technician ghar mai aaidincha ki self-configure garnu parcha?",
+      "domain": "customer_support",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 6
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_013",
+      "text": "Mero flight reschedule garna agent le ekdum prompt help garyo, stress free bhayo.",
+      "domain": "customer_support",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "neutral",
+        "negative",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 4,
+        "neutral": 1,
+        "negative": 1
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_014",
+      "text": "InDrive ma bid accept garepachi ride cancel gardiyo, warning point dinu parcha yesto lai.",
+      "domain": "customer_support",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "negative",
+        "negative",
+        "neutral",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 5,
+        "neutral": 1
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_015",
+      "text": "Khalti bata movie ticket book gareko cashback instant aayo, smooth service.",
+      "domain": "customer_support",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 6
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_016",
+      "text": "Food delivery ma order wrong aayo, veg ko thau ma chicken pathaidiyo.",
+      "domain": "customer_support",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "neutral",
+        "negative",
+        "neutral",
+        "neutral",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 3,
+        "neutral": 3
+      },
+      "majority_label": "negative",
+      "confidence": "medium",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_017",
+      "text": "Dollar card apply garna k k procedure follow garna parcha online?",
+      "domain": "customer_support",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "positive",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 5,
+        "positive": 1
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_018",
+      "text": "Live chat agent le bot jastai automated copy-paste reply matra dincha, real person chaina?",
+      "domain": "customer_support",
+      "author_label": "negative",
+      "rater_labels": [
+        "neutral",
+        "negative",
+        "negative",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 4,
+        "negative": 2
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "CS_019",
+      "text": "Electricity bill payment garepachi bill status clear huna kati time lagcha NEA system ma?",
+      "domain": "customer_support",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "negative",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 5,
+        "negative": 1
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_020",
+      "text": "App update garepachi crash bhairacha, login screen mai stuck huncha.",
+      "domain": "customer_support",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "neutral",
+        "negative",
+        "neutral",
+        "neutral",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 3,
+        "neutral": 3
+      },
+      "majority_label": "negative",
+      "confidence": "medium",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_021",
+      "text": "Helpline ma call garda 25 minute hold ma rakhyo, last ma call nai katdiyo.",
+      "domain": "customer_support",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "negative",
+        "negative",
+        "negative",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 6
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_022",
+      "text": "Secondary secondary number change garna bank visit garnai parne ho?",
+      "domain": "customer_support",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 6
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_023",
+      "text": "Pathao rider le safe riding garyo, helmet pani clean thyo, great service.",
+      "domain": "customer_support",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 6
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_024",
+      "text": "WorldLink ko NetTV app ma channel haru sabai buffering matra huncha, please fix.",
+      "domain": "customer_support",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "neutral",
+        "negative",
+        "neutral",
+        "neutral",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 3,
+        "neutral": 3
+      },
+      "majority_label": "negative",
+      "confidence": "medium",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "CS_025",
+      "text": "Account statement email ma send garna request kasari pathaune?",
+      "domain": "customer_support",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 6
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_001",
+      "text": "Rastriya Parichayapatra (NID) biometric verification ko lagi k k documents submit garna parcha hola?",
+      "domain": "formal_civic",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 6
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_002",
+      "text": "Ward office ko online portal ma tax payment verify bhayeko official receipt print garna sakiyo.",
+      "domain": "formal_civic",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 2,
+        "neutral": 4
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "FORMAL_003",
+      "text": "Server down bhayera aaja din bhari kunai pani sarkari kaam huna sakena, ekdum frustrating thyo.",
+      "domain": "formal_civic",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "negative",
+        "negative",
+        "negative",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 6
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_004",
+      "text": "Driving license renew garne online date kaile khulcha hola janakari paam na.",
+      "domain": "formal_civic",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 6
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_005",
+      "text": "Nagarikta ma spelling mistake bhako le NID ma mismatch dekhayo, correction process k ho?",
+      "domain": "formal_civic",
+      "author_label": "neutral",
+      "rater_labels": [
+        "negative",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "negative": 1,
+        "neutral": 5
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_006",
+      "text": "Smart driving license print bhayera auna 2 barsa lagyo, kasto slow administration ho.",
+      "domain": "formal_civic",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "neutral",
+        "negative",
+        "negative",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 5,
+        "neutral": 1
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_007",
+      "text": "Passport department ma e-passport verification ekdum systematically organize gareko raixa, line fast thyo.",
+      "domain": "formal_civic",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "positive",
+        "positive",
+        "neutral",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 4,
+        "neutral": 2
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_008",
+      "text": "TU ko transcript nikalna aaja pani token line ma 4 ghanta basnu paryo, digitize kaile garne?",
+      "domain": "formal_civic",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "neutral",
+        "negative",
+        "negative",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "negative": 3,
+        "neutral": 3
+      },
+      "majority_label": "negative",
+      "confidence": "medium",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_009",
+      "text": "Police clearance report online portal bata apply gareko 3 din mai verify bhayera download garna milyo.",
+      "domain": "formal_civic",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "positive",
+        "positive",
+        "neutral",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 4,
+        "neutral": 2
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_010",
+      "text": "Online appointment date booking garda sabai slot 10 second mai full dekhaucha, error ho ki setting?",
+      "domain": "formal_civic",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "neutral",
+        "negative",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "negative": 2,
+        "neutral": 4
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": false
+    },
+    {
+      "sentence_id": "FORMAL_011",
+      "text": "Nagarik App ma citizenship ra license details link bhayo, aaba physical card boknu pardaina.",
+      "domain": "formal_civic",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "positive",
+        "positive",
+        "neutral",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 4,
+        "neutral": 2
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_012",
+      "text": "Marriage registration ko lagi online form kata bata bharna sakincha?",
+      "domain": "formal_civic",
+      "author_label": "neutral",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "neutral",
+        "neutral",
+        "positive",
+        "neutral"
+      ],
+      "vote_counts": {
+        "positive": 2,
+        "neutral": 4
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_013",
+      "text": "Malpot karyalaya ma aaja pani ghus bina kaam aagadi badhdaina, digitalization naam matra ko raixa.",
+      "domain": "formal_civic",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "neutral",
+        "negative",
+        "negative",
+        "neutral",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 4,
+        "neutral": 2
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_014",
+      "text": "Voter ID card banauna ward office ma bihana kati baje dekhi token distribution huncha?",
+      "domain": "formal_civic",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "positive",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 5,
+        "positive": 1
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_015",
+      "text": "Yatayat karyalaya ko trial track ma camera monitoring bhayeko le unfair fail garna paudaina aaba, ramro step.",
+      "domain": "formal_civic",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "positive",
+        "positive",
+        "neutral",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 4,
+        "neutral": 2
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_016",
+      "text": "PAN card online generate garna Inland Revenue Department (IRD) ko server ekdum slow cha.",
+      "domain": "formal_civic",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "neutral",
+        "negative",
+        "neutral",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 4,
+        "neutral": 2
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_017",
+      "text": "Company registration online portal ma digital signature upload garna milena, error code 500 aauxa.",
+      "domain": "formal_civic",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "neutral",
+        "negative",
+        "neutral",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 4,
+        "neutral": 2
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_018",
+      "text": "Sarkari hospital ko OPD ticket online Nagarik App bata katera line basnu parena, great reform.",
+      "domain": "formal_civic",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "positive",
+        "positive",
+        "neutral",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 4,
+        "neutral": 2
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_019",
+      "text": "Foreign degree equivalence garna Sanothimi ma k k documents physically submit garnu parcha?",
+      "domain": "formal_civic",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 6
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_020",
+      "text": "Social Security Fund (SSF) claim claim portal ekdum complex cha, normal citizen le bujhnai sakdaina.",
+      "domain": "formal_civic",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "neutral",
+        "negative",
+        "neutral",
+        "negative",
+        "negative"
+      ],
+      "vote_counts": {
+        "negative": 4,
+        "neutral": 2
+      },
+      "majority_label": "negative",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_021",
+      "text": "Birth certificate ma name change garna ward recommendation liyera DAO nai pugnu parne ho?",
+      "domain": "formal_civic",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 6
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_022",
+      "text": "Kathmandu Metropolitan City ko complain portal ma pothole report gareko 24 hours vitra patch garyo, impressive!",
+      "domain": "formal_civic",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 5,
+        "neutral": 1
+      },
+      "majority_label": "positive",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_023",
+      "text": "No Objection Certificate (NOC) online verification verify bhayeko SMS aayo, aaba print garna milcha.",
+      "domain": "formal_civic",
+      "author_label": "positive",
+      "rater_labels": [
+        "positive",
+        "neutral",
+        "neutral",
+        "neutral",
+        "positive",
+        "positive"
+      ],
+      "vote_counts": {
+        "positive": 3,
+        "neutral": 3
+      },
+      "majority_label": "positive",
+      "confidence": "medium",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_024",
+      "text": "Parliament building agadi ko protest le garda Maitighar route block cha, alternative bato linu hola.",
+      "domain": "formal_civic",
+      "author_label": "neutral",
+      "rater_labels": [
+        "neutral",
+        "neutral",
+        "positive",
+        "neutral",
+        "positive",
+        "neutral"
+      ],
+      "vote_counts": {
+        "neutral": 4,
+        "positive": 2
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": true
+    },
+    {
+      "sentence_id": "FORMAL_025",
+      "text": "Government website haru kina .gov.np domain ma HTTPS SSL certificate renew nagari expired chodchan?",
+      "domain": "formal_civic",
+      "author_label": "negative",
+      "rater_labels": [
+        "negative",
+        "neutral",
+        "negative",
+        "neutral",
+        "neutral",
+        "neutral"
+      ],
+      "vote_counts": {
+        "negative": 2,
+        "neutral": 4
+      },
+      "majority_label": "neutral",
+      "confidence": "high",
+      "author_matches_majority": false
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "CHAT_001",
+    "domain": "casual_chat",
+    "text": "Hijo ko football match kasto babbal thyo yaar, last second ma goal handiyo!",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "slang_present": true,
+    "has_english_words": true,
+    "linguistic_notes": "Slang 'babbal', 'handiyo' with English 'football match', 'last second', 'goal'"
+  },
+  {
+    "id": "CHAT_002",
+    "domain": "casual_chat",
+    "text": "Kasto jhur weather aaja ta, katai jana ni man chaina.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "slang_present": true,
+    "has_english_words": true,
+    "linguistic_notes": "Slang 'jhur' (bad/boring) with English 'weather'"
+  },
+  {
+    "id": "CHAT_003",
+    "domain": "casual_chat",
+    "text": "Bholi college paxi k cha ta plan bro? Chiya khana jane hoina?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "slang_present": true,
+    "has_english_words": true,
+    "linguistic_notes": "Casual invitation/inquiry with 'bro', 'chiya khana'"
+  },
+  {
+    "id": "CHAT_004",
+    "domain": "casual_chat",
+    "text": "Tero kura sunera haso uthyo malai, kasto hawa kura gareko budo.",
+    "sentiment": "negative",
+    "sub_intent": "mockery",
+    "slang_present": true,
+    "has_english_words": false,
+    "linguistic_notes": "Informal teasing using 'hawa' and 'budo'"
+  },
+  {
+    "id": "CHAT_005",
+    "domain": "casual_chat",
+    "text": "Congratulations bro! Dherai khusi lagyo tero success dekhera, party chaiyo hai.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "slang_present": false,
+    "has_english_words": true,
+    "linguistic_notes": "Warm congratulatory message with English 'congratulations', 'success', 'party'"
+  },
+  {
+    "id": "ECOM_001",
+    "domain": "ecommerce",
+    "text": "Yo hoodie ko cloth quality ekdum premium cha, size pani perfectly fit bhayo.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "slang_present": false,
+    "has_english_words": true,
+    "linguistic_notes": "Product review praising fabric and sizing"
+  },
+  {
+    "id": "ECOM_002",
+    "domain": "ecommerce",
+    "text": "Photo ma dekheko bhanda real ma ekdum cheap plastic material raixa, don't buy.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "slang_present": false,
+    "has_english_words": true,
+    "linguistic_notes": "Product complaint discouraging purchase"
+  },
+  {
+    "id": "ECOM_003",
+    "domain": "ecommerce",
+    "text": "Delivery 2 din vitra aai pugyo, packaging ni safe thyo.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "slang_present": false,
+    "has_english_words": true,
+    "linguistic_notes": "Logistics feedback regarding delivery time and packaging"
+  },
+  {
+    "id": "ECOM_004",
+    "domain": "ecommerce",
+    "text": "Size change garna milcha ki mildaina? Mero lagi ali thulo bhayo.",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "slang_present": false,
+    "has_english_words": true,
+    "linguistic_notes": "Exchange/return inquiry"
+  },
+  {
+    "id": "ECOM_005",
+    "domain": "ecommerce",
+    "text": "Price herda thikai cha, regular use ko lagi best option.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "slang_present": false,
+    "has_english_words": true,
+    "linguistic_notes": "Value-for-money endorsement"
+  },
+  {
+    "id": "ECOM_006",
+    "domain": "ecommerce",
+    "text": "Totally duplicate product pathaidiyo, original brand ko seal nai broken thyo.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "slang_present": false,
+    "has_english_words": true,
+    "linguistic_notes": "Counterfeit complaint with strong negative sentiment"
+  },
+  {
+    "id": "CS_001",
+    "domain": "customer_support",
+    "text": "Mero bank account bata paisa katisakyo tara ride booking cancel bhayo, refund kaile aauchha?",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "slang_present": false,
+    "has_english_words": true,
+    "linguistic_notes": "Ride-sharing billing failure inquiry"
+  },
+  {
+    "id": "CS_002",
+    "domain": "customer_support",
+    "text": "Customer service agent le ekdum politely help garnu bhayo, problem 10 minutes ma solve bhayo.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "slang_present": false,
+    "has_english_words": true,
+    "linguistic_notes": "Positive support staff feedback"
+  },
+  {
+    "id": "CS_003",
+    "domain": "customer_support",
+    "text": "ATM card block bhayo bhane unblock garna branch nai aaunu parcha ki mobile banking bata milcha?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "slang_present": false,
+    "has_english_words": true,
+    "linguistic_notes": "Banking card status inquiry"
+  },
+  {
+    "id": "CS_004",
+    "domain": "customer_support",
+    "text": "Internet 3 din dekhi slow chalirahecha, call garda pani kasaile respond gardaina.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "slang_present": false,
+    "has_english_words": true,
+    "linguistic_notes": "ISP latency and unresponsiveness grievance"
+  },
+  {
+    "id": "CS_005",
+    "domain": "customer_support",
+    "text": "Lalitpur area ma delivery available cha ki out of valley matra ho?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "slang_present": false,
+    "has_english_words": true,
+    "linguistic_notes": "Geographical coverage inquiry"
+  },
+  {
+    "id": "FORMAL_001",
+    "domain": "formal_civic",
+    "text": "Rastriya Parichayapatra (NID) biometric verification ko lagi k k documents submit garna parcha hola?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "slang_present": false,
+    "has_english_words": true,
+    "linguistic_notes": "Civic/government documentation inquiry"
+  },
+  {
+    "id": "FORMAL_002",
+    "domain": "formal_civic",
+    "text": "Ward office ko online portal ma tax payment verify bhayeko official receipt print garna sakiyo.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "slang_present": false,
+    "has_english_words": true,
+    "linguistic_notes": "Smooth civic portal interaction report"
+  },
+  {
+    "id": "FORMAL_003",
+    "domain": "formal_civic",
+    "text": "Server down bhayera aaja din bhari kunai pani sarkari kaam huna sakena, ekdum frustrating thyo.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "slang_present": false,
+    "has_english_words": true,
+    "linguistic_notes": "E-governance server outage complaint"
+  },
+  {
+    "id": "FORMAL_004",
+    "domain": "formal_civic",
+    "text": "Driving license renew garne online date kaile khulcha hola janakari paam na.",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "slang_present": false,
+    "has_english_words": true,
+    "linguistic_notes": "Polite civic service inquiry"
+  }
+]

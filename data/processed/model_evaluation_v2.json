@@ -1,0 +1,86 @@
+[
+  {
+    "name": "LLaMA-3.2-3B Zero-Shot",
+    "acc_auth": 64.0,
+    "f1_auth": 0.6228055077452668,
+    "acc_eng": 62.5,
+    "f1_eng": 0.6207467822097616,
+    "domain_acc": {
+      "casual_chat": 60.0,
+      "ecommerce": 52.0,
+      "customer_support": 88.0,
+      "formal_civic": 56.00000000000001
+    },
+    "n_eng": 80
+  },
+  {
+    "name": "LLaMA-3.2-3B 3-Shot",
+    "acc_auth": 62.0,
+    "f1_auth": 0.5216086094590767,
+    "acc_eng": 61.25000000000001,
+    "f1_eng": 0.5291005291005291,
+    "domain_acc": {
+      "casual_chat": 52.0,
+      "ecommerce": 72.0,
+      "customer_support": 76.0,
+      "formal_civic": 48.0
+    },
+    "n_eng": 80
+  },
+  {
+    "name": "Gemma-2-2B Zero-Shot",
+    "acc_auth": 72.0,
+    "f1_auth": 0.7073138795361018,
+    "acc_eng": 73.75,
+    "f1_eng": 0.7321696294709787,
+    "domain_acc": {
+      "casual_chat": 60.0,
+      "ecommerce": 68.0,
+      "customer_support": 88.0,
+      "formal_civic": 72.0
+    },
+    "n_eng": 80
+  },
+  {
+    "name": "Gemma-2-2B 3-Shot",
+    "acc_auth": 74.0,
+    "f1_auth": 0.7344062291805463,
+    "acc_eng": 76.25,
+    "f1_eng": 0.7623363810933178,
+    "domain_acc": {
+      "casual_chat": 60.0,
+      "ecommerce": 80.0,
+      "customer_support": 88.0,
+      "formal_civic": 68.0
+    },
+    "n_eng": 80
+  },
+  {
+    "name": "Qwen-2.5-3B Zero-Shot",
+    "acc_auth": 77.0,
+    "f1_auth": 0.7714506447970524,
+    "acc_eng": 80.0,
+    "f1_eng": 0.8020454058684944,
+    "domain_acc": {
+      "casual_chat": 76.0,
+      "ecommerce": 80.0,
+      "customer_support": 88.0,
+      "formal_civic": 64.0
+    },
+    "n_eng": 80
+  },
+  {
+    "name": "Qwen-2.5-3B 3-Shot",
+    "acc_auth": 80.0,
+    "f1_auth": 0.8007623007623007,
+    "acc_eng": 81.25,
+    "f1_eng": 0.8136752136752138,
+    "domain_acc": {
+      "casual_chat": 80.0,
+      "ecommerce": 80.0,
+      "customer_support": 88.0,
+      "formal_civic": 72.0
+    },
+    "n_eng": 80
+  }
+]

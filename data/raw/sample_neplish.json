@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "text": "Yo product ekdum babbal cha, delivery pani fast thyo!",
+    "sentiment": "positive",
+    "notes": "Slang 'babbal' (awesome), English 'product', 'delivery', 'fast'"
+  },
+  {
+    "id": 2,
+    "text": "Khai ma ta satisfied bhaina, quality ekdum cheap raixa.",
+    "sentiment": "negative",
+    "notes": "Code-mixed: 'satisfied', 'quality', 'cheap'"
+  },
+  {
+    "id": 3,
+    "text": "Bholi samma parcel aai pugcha ki mildaina hola?",
+    "sentiment": "neutral",
+    "notes": "Standard query/inquiry"
+  },
+  {
+    "id": 4,
+    "text": "Worst experience ever yaar, paisa refund garidinus please.",
+    "sentiment": "negative",
+    "notes": "Strong negative sentiment with plea"
+  },
+  {
+    "id": 5,
+    "text": "Aaja order gareko, track kasari garne bro?",
+    "sentiment": "neutral",
+    "notes": "Informal inquiry"
+  },
+  {
+    "id": 6,
+    "text": "Dherai ramro service, staff haru pani ekdum helpful chan.",
+    "sentiment": "positive",
+    "notes": "Positive review with Nepali + English 'service', 'staff', 'helpful'"
+  },
+  {
+    "id": 7,
+    "text": "Total waste of money, kaam nai gardaina.",
+    "sentiment": "negative",
+    "notes": "English idiom + Nepali verb"
+  },
+  {
+    "id": 8,
+    "text": "Aru color options haru available cha ki chaina?",
+    "sentiment": "neutral",
+    "notes": "Product specification question"
+  },
+  {
+    "id": 9,
+    "text": "Mero favorite brand banisakyo yo ta, super quality!",
+    "sentiment": "positive",
+    "notes": "Enthusiastic customer endorsement"
+  },
+  {
+    "id": 10,
+    "text": "Price ali dherai bhayo tara product chai thikai cha.",
+    "sentiment": "neutral",
+    "notes": "Mixed/neutral review"
+  }
+]

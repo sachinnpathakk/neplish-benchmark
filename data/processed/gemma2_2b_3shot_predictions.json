@@ -1,0 +1,902 @@
+[
+  {
+    "id": "CHAT_001",
+    "domain": "casual_chat",
+    "text": "Hijo ko football match kasto babbal thyo yaar, last second ma goal handiyo!",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 9.53136157989502
+  },
+  {
+    "id": "CHAT_002",
+    "domain": "casual_chat",
+    "text": "Kasto jhur weather aaja ta, katai niskinai man chaina.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4833791255950928
+  },
+  {
+    "id": "CHAT_003",
+    "domain": "casual_chat",
+    "text": "Bholi college paxi k cha ta plan bro? Chiya khana jane hoina?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4592869281768799
+  },
+  {
+    "id": "CHAT_004",
+    "domain": "casual_chat",
+    "text": "Tero kura sunera haso uthyo malai, kasto hawa kura gareko budo.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.46250104904174805
+  },
+  {
+    "id": "CHAT_005",
+    "domain": "casual_chat",
+    "text": "Congratulations bro! Dherai khusi lagyo tero success dekhera, party chaiyo hai.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.48958706855773926
+  },
+  {
+    "id": "CHAT_006",
+    "domain": "casual_chat",
+    "text": "Aaja bihana bata light aune jane garera dimag kharab gari sakyo.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.48166608810424805
+  },
+  {
+    "id": "CHAT_007",
+    "domain": "casual_chat",
+    "text": "Weekend ma Mustang tira ghumna jane sochdai chu, best route kasto hola?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.45957422256469727
+  },
+  {
+    "id": "CHAT_008",
+    "domain": "casual_chat",
+    "text": "Yo naya movie herna gako, paisa ra time duitai khera gayo, slow pacing thyo.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "positive",
+    "latency_seconds": 0.548696756362915
+  },
+  {
+    "id": "CHAT_009",
+    "domain": "casual_chat",
+    "text": "Kasto ramro photo khicheko yaar, lighting ekdum natural raixa.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.4820699691772461
+  },
+  {
+    "id": "CHAT_010",
+    "domain": "casual_chat",
+    "text": "Ghar bata hostel sarnu parla jasto cha, daily travel dherai thakaune bhayo.",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.6622562408447266
+  },
+  {
+    "id": "CHAT_011",
+    "domain": "casual_chat",
+    "text": "Khai malai ta kei thaha chaina, aafai bujh na ekchoti gayera.",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4782557487487793
+  },
+  {
+    "id": "CHAT_012",
+    "domain": "casual_chat",
+    "text": "Euta solid gaming laptop recommend gara na under 1 lakh, mainly coding ko lagi pani.",
+    "audited_truth": "neutral",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.48477625846862793
+  },
+  {
+    "id": "CHAT_013",
+    "domain": "casual_chat",
+    "text": "Tyo restaurant ko momo ta ekdum overrated thyo, jhol momo ma taste nai chaina.",
+    "audited_truth": "negative",
+    "engaged_consensus": "neutral",
+    "model_prediction": "negative",
+    "latency_seconds": 0.48451900482177734
+  },
+  {
+    "id": "CHAT_014",
+    "domain": "casual_chat",
+    "text": "Aaja ko exam ta expect gare bhanda dherai sajilo aayo, sabai question milaye jasto cha.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.5252490043640137
+  },
+  {
+    "id": "CHAT_015",
+    "domain": "casual_chat",
+    "text": "Sadhai traffic jam le garda 15 minute ko bato ma 1 ghanta lagcha, kasto saharo ho yo.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.5391161441802979
+  },
+  {
+    "id": "CHAT_016",
+    "domain": "casual_chat",
+    "text": "Chiya khana jane bhaye 5:30 tira pasal agadi bhetau hai ta.",
+    "audited_truth": "neutral",
+    "engaged_consensus": "positive",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4857819080352783
+  },
+  {
+    "id": "CHAT_017",
+    "domain": "casual_chat",
+    "text": "Bhai tero presentation babbal bhayo aaja, confidence ekdum top notch thyo.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.48531198501586914
+  },
+  {
+    "id": "CHAT_018",
+    "domain": "casual_chat",
+    "text": "Ratbhari sutnai sakina garmi le garda, fan le pani tatotato hawa matra falxa.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.48488330841064453
+  },
+  {
+    "id": "CHAT_019",
+    "domain": "casual_chat",
+    "text": "Bhaneko bela ma kasaile reply gardaina, sabai aafnai dhun ma chan.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4870171546936035
+  },
+  {
+    "id": "CHAT_020",
+    "domain": "casual_chat",
+    "text": "Sasto ma ramro acoustic guitar kata paucha Kathmandu ma?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4637000560760498
+  },
+  {
+    "id": "CHAT_021",
+    "domain": "casual_chat",
+    "text": "Mero sathi le naya bike kinecha, ride ma jane plan bandai cha aaba.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.47916603088378906
+  },
+  {
+    "id": "CHAT_022",
+    "domain": "casual_chat",
+    "text": "Kasto bore bhairacha aaja ta, kunai ramro anime suggest gara na guys.",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "positive",
+    "latency_seconds": 0.4586799144744873
+  },
+  {
+    "id": "CHAT_023",
+    "domain": "casual_chat",
+    "text": "Tyo naya coffee shop ko ambiance ekdum aesthetic cha, photo khichna perfect.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.4839160442352295
+  },
+  {
+    "id": "CHAT_024",
+    "domain": "casual_chat",
+    "text": "Kati dherai assignment deko ho sem start huna sath, rest garne time nai bhayena.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.48337674140930176
+  },
+  {
+    "id": "CHAT_025",
+    "domain": "casual_chat",
+    "text": "Aaja sanjha tira football khelnu parcha, dherai din bhayo ground nagako.",
+    "audited_truth": "neutral",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.4842488765716553
+  },
+  {
+    "id": "ECOM_001",
+    "domain": "ecommerce",
+    "text": "Yo hoodie ko cloth quality ekdum premium cha, size perfectly fit bhayo.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.45707201957702637
+  },
+  {
+    "id": "ECOM_002",
+    "domain": "ecommerce",
+    "text": "Photo ma dekheko bhanda real ma ekdum cheap plastic material raixa, don't buy.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.48358798027038574
+  },
+  {
+    "id": "ECOM_003",
+    "domain": "ecommerce",
+    "text": "Delivery 2 din vitra aai pugyo, packaging ni safe thyo.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "negative",
+    "latency_seconds": 0.4853081703186035
+  },
+  {
+    "id": "ECOM_004",
+    "domain": "ecommerce",
+    "text": "Size change garna milcha ki mildaina? Mero lagi ali thulo bhayo.",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "positive",
+    "latency_seconds": 0.4809231758117676
+  },
+  {
+    "id": "ECOM_005",
+    "domain": "ecommerce",
+    "text": "Price herda thikai cha, regular daily use ko lagi best option.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.45744800567626953
+  },
+  {
+    "id": "ECOM_006",
+    "domain": "ecommerce",
+    "text": "Totally duplicate product pathaidiyo, original brand ko seal nai broken thyo.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.4839940071105957
+  },
+  {
+    "id": "ECOM_007",
+    "domain": "ecommerce",
+    "text": "Sound quality ta babbal cha bass heavy geet haru sunna ko lagi.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.4866371154785156
+  },
+  {
+    "id": "ECOM_008",
+    "domain": "ecommerce",
+    "text": "11.11 sale ma order gareko 15 din bhayo aaja samma dispatch nai bhayeko chaina.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.5403890609741211
+  },
+  {
+    "id": "ECOM_009",
+    "domain": "ecommerce",
+    "text": "Seller ekdum genuine raixa, question sodheko 5 minute vitra clarify gardiyo.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.4597818851470947
+  },
+  {
+    "id": "ECOM_010",
+    "domain": "ecommerce",
+    "text": "Warranty card ma stamp nai chaina, future ma claim kasari garne?",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.48630714416503906
+  },
+  {
+    "id": "ECOM_011",
+    "domain": "ecommerce",
+    "text": "Cash on delivery available cha ki online payment compulsory ho?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4865102767944336
+  },
+  {
+    "id": "ECOM_012",
+    "domain": "ecommerce",
+    "text": "Mero address ma delivery charge kati lagcha hola Pokhara ko lagi?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.47728395462036133
+  },
+  {
+    "id": "ECOM_013",
+    "domain": "ecommerce",
+    "text": "Return process garera paisa refund auna kati time lagcha normally?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4586927890777588
+  },
+  {
+    "id": "ECOM_014",
+    "domain": "ecommerce",
+    "text": "Box open garera herda screen ma scratch thyo, replacement request haleko chu.",
+    "audited_truth": "negative",
+    "engaged_consensus": "neutral",
+    "model_prediction": "negative",
+    "latency_seconds": 0.4866478443145752
+  },
+  {
+    "id": "ECOM_015",
+    "domain": "ecommerce",
+    "text": "Overpriced lagyo malai, New Road ko shop ma yo bhanda 500 sasto ma paucha.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.5517880916595459
+  },
+  {
+    "id": "ECOM_016",
+    "domain": "ecommerce",
+    "text": "Color exactly picture ma jasto thyo tei aayo, finish ekdum clean cha.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.47310328483581543
+  },
+  {
+    "id": "ECOM_017",
+    "domain": "ecommerce",
+    "text": "Battery backup ekdum poor raixa, 2 ghanta mai drain huncha.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.46508193016052246
+  },
+  {
+    "id": "ECOM_018",
+    "domain": "ecommerce",
+    "text": "Kati din vitra exchange garna sakincha policy anusar?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.48514294624328613
+  },
+  {
+    "id": "ECOM_019",
+    "domain": "ecommerce",
+    "text": "Item genuine hoina bhane return garera 100% money back paucha?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "positive",
+    "latency_seconds": 0.4865758419036865
+  },
+  {
+    "id": "ECOM_020",
+    "domain": "ecommerce",
+    "text": "Fabric ekdum soft cha, winter season ko lagi perfect buy bhayo.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.47053098678588867
+  },
+  {
+    "id": "ECOM_021",
+    "domain": "ecommerce",
+    "text": "Customer service le order status update garna 3 din lagayo, very irresponsible.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.4660072326660156
+  },
+  {
+    "id": "ECOM_022",
+    "domain": "ecommerce",
+    "text": "Packaging double bubble wrap garera pathako raixa, damage hune chance nai thena.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.49001216888427734
+  },
+  {
+    "id": "ECOM_023",
+    "domain": "ecommerce",
+    "text": "Same model online ma 1200 cha, offline ma 1500 bhancha, worth it cha.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.5472099781036377
+  },
+  {
+    "id": "ECOM_024",
+    "domain": "ecommerce",
+    "text": "Tyo shoes ko sole ek hapta mai ukkiyo, build quality ekdum poor.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.48941731452941895
+  },
+  {
+    "id": "ECOM_025",
+    "domain": "ecommerce",
+    "text": "Voucher code apply garna mildaina raixa aaja, technical glitch ho ki expired bhayeko?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "negative",
+    "latency_seconds": 0.46894311904907227
+  },
+  {
+    "id": "CS_001",
+    "domain": "customer_support",
+    "text": "Mero bank account bata paisa katisakyo tara ride booking cancel bhayo, refund kaile aauchha?",
+    "audited_truth": "negative",
+    "engaged_consensus": "neutral",
+    "model_prediction": "negative",
+    "latency_seconds": 0.5225811004638672
+  },
+  {
+    "id": "CS_002",
+    "domain": "customer_support",
+    "text": "Customer service agent le ekdum politely help garnu bhayo, problem 10 minutes ma solve bhayo.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.49658799171447754
+  },
+  {
+    "id": "CS_003",
+    "domain": "customer_support",
+    "text": "ATM card block bhayo bhane unblock garna branch nai aaunu parcha ki mobile banking bata milcha?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "negative",
+    "latency_seconds": 0.5032739639282227
+  },
+  {
+    "id": "CS_004",
+    "domain": "customer_support",
+    "text": "Internet 3 din dekhi slow chalirahecha, call garda pani kasaile respond gardaina.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.48108386993408203
+  },
+  {
+    "id": "CS_005",
+    "domain": "customer_support",
+    "text": "Lalitpur area ma delivery available cha ki out of valley matra ho?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4877352714538574
+  },
+  {
+    "id": "CS_006",
+    "domain": "customer_support",
+    "text": "Rider le app ko bhanda extra 100 maagyo, complain register kasari garne?",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.5004398822784424
+  },
+  {
+    "id": "CS_007",
+    "domain": "customer_support",
+    "text": "KYC update garna form submit gareko 1 week bhayo, aaja samma verify bhayeko chaina.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.5339298248291016
+  },
+  {
+    "id": "CS_008",
+    "domain": "customer_support",
+    "text": "Mobile banking password reset garna OTP nai aaudaina, server issue ho?",
+    "audited_truth": "negative",
+    "engaged_consensus": "neutral",
+    "model_prediction": "negative",
+    "latency_seconds": 0.484835147857666
+  },
+  {
+    "id": "CS_009",
+    "domain": "customer_support",
+    "text": "Fiber wire break bhayeko thyo, technician le aayera 1 ghanta ma naya jodi diyo, thanks!",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "negative",
+    "latency_seconds": 0.5500528812408447
+  },
+  {
+    "id": "CS_010",
+    "domain": "customer_support",
+    "text": "Transaction fail bhayo tara account bata balance katti bhayo, reversal kaile huncha?",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.4782369136810303
+  },
+  {
+    "id": "CS_011",
+    "domain": "customer_support",
+    "text": "Pathao car book gareko 20 minute samma rider aafnai thau ma basirakhyo, move nai garena.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.531790018081665
+  },
+  {
+    "id": "CS_012",
+    "domain": "customer_support",
+    "text": "New router setup garna technician ghar mai aaidincha ki self-configure garnu parcha?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4961667060852051
+  },
+  {
+    "id": "CS_013",
+    "domain": "customer_support",
+    "text": "Mero flight reschedule garna agent le ekdum prompt help garyo, stress free bhayo.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.4891040325164795
+  },
+  {
+    "id": "CS_014",
+    "domain": "customer_support",
+    "text": "InDrive ma bid accept garepachi ride cancel gardiyo, warning point dinu parcha yesto lai.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.4746990203857422
+  },
+  {
+    "id": "CS_015",
+    "domain": "customer_support",
+    "text": "Khalti bata movie ticket book gareko cashback instant aayo, smooth service.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.47152113914489746
+  },
+  {
+    "id": "CS_016",
+    "domain": "customer_support",
+    "text": "Food delivery ma order wrong aayo, veg ko thau ma chicken pathaidiyo.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.4949760437011719
+  },
+  {
+    "id": "CS_017",
+    "domain": "customer_support",
+    "text": "Dollar card apply garna k k procedure follow garna parcha online?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4969761371612549
+  },
+  {
+    "id": "CS_018",
+    "domain": "customer_support",
+    "text": "Live chat agent le bot jastai automated copy-paste reply matra dincha, real person chaina?",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.47709178924560547
+  },
+  {
+    "id": "CS_019",
+    "domain": "customer_support",
+    "text": "Electricity bill payment garepachi bill status clear huna kati time lagcha NEA system ma?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4720590114593506
+  },
+  {
+    "id": "CS_020",
+    "domain": "customer_support",
+    "text": "App update garepachi crash bhairacha, login screen mai stuck huncha.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.4900960922241211
+  },
+  {
+    "id": "CS_021",
+    "domain": "customer_support",
+    "text": "Helpline ma call garda 25 minute hold ma rakhyo, last ma call nai katdiyo.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.494204044342041
+  },
+  {
+    "id": "CS_022",
+    "domain": "customer_support",
+    "text": "Secondary secondary number change garna bank visit garnai parne ho?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4685959815979004
+  },
+  {
+    "id": "CS_023",
+    "domain": "customer_support",
+    "text": "Pathao rider le safe riding garyo, helmet pani clean thyo, great service.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.4723548889160156
+  },
+  {
+    "id": "CS_024",
+    "domain": "customer_support",
+    "text": "WorldLink ko NetTV app ma channel haru sabai buffering matra huncha, please fix.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.4909939765930176
+  },
+  {
+    "id": "CS_025",
+    "domain": "customer_support",
+    "text": "Account statement email ma send garna request kasari pathaune?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.48649001121520996
+  },
+  {
+    "id": "FORMAL_001",
+    "domain": "formal_civic",
+    "text": "Rastriya Parichayapatra (NID) biometric verification ko lagi k k documents submit garna parcha hola?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.46318626403808594
+  },
+  {
+    "id": "FORMAL_002",
+    "domain": "formal_civic",
+    "text": "Ward office ko online portal ma tax payment verify bhayeko official receipt print garna sakiyo.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4716329574584961
+  },
+  {
+    "id": "FORMAL_003",
+    "domain": "formal_civic",
+    "text": "Server down bhayera aaja din bhari kunai pani sarkari kaam huna sakena, ekdum frustrating thyo.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.549144983291626
+  },
+  {
+    "id": "FORMAL_004",
+    "domain": "formal_civic",
+    "text": "Driving license renew garne online date kaile khulcha hola janakari paam na.",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4878106117248535
+  },
+  {
+    "id": "FORMAL_005",
+    "domain": "formal_civic",
+    "text": "Nagarikta ma spelling mistake bhako le NID ma mismatch dekhayo, correction process k ho?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4632081985473633
+  },
+  {
+    "id": "FORMAL_006",
+    "domain": "formal_civic",
+    "text": "Smart driving license print bhayera auna 2 barsa lagyo, kasto slow administration ho.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.47539806365966797
+  },
+  {
+    "id": "FORMAL_007",
+    "domain": "formal_civic",
+    "text": "Passport department ma e-passport verification ekdum systematically organize gareko raixa, line fast thyo.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.4880976676940918
+  },
+  {
+    "id": "FORMAL_008",
+    "domain": "formal_civic",
+    "text": "TU ko transcript nikalna aaja pani token line ma 4 ghanta basnu paryo, digitize kaile garne?",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.5463261604309082
+  },
+  {
+    "id": "FORMAL_009",
+    "domain": "formal_civic",
+    "text": "Police clearance report online portal bata apply gareko 3 din mai verify bhayera download garna milyo.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.45994997024536133
+  },
+  {
+    "id": "FORMAL_010",
+    "domain": "formal_civic",
+    "text": "Online appointment date booking garda sabai slot 10 second mai full dekhaucha, error ho ki setting?",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.4806060791015625
+  },
+  {
+    "id": "FORMAL_011",
+    "domain": "formal_civic",
+    "text": "Nagarik App ma citizenship ra license details link bhayo, aaba physical card boknu pardaina.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4879169464111328
+  },
+  {
+    "id": "FORMAL_012",
+    "domain": "formal_civic",
+    "text": "Marriage registration ko lagi online form kata bata bharna sakincha?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4864771366119385
+  },
+  {
+    "id": "FORMAL_013",
+    "domain": "formal_civic",
+    "text": "Malpot karyalaya ma aaja pani ghus bina kaam aagadi badhdaina, digitalization naam matra ko raixa.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.542487621307373
+  },
+  {
+    "id": "FORMAL_014",
+    "domain": "formal_civic",
+    "text": "Voter ID card banauna ward office ma bihana kati baje dekhi token distribution huncha?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.500586986541748
+  },
+  {
+    "id": "FORMAL_015",
+    "domain": "formal_civic",
+    "text": "Yatayat karyalaya ko trial track ma camera monitoring bhayeko le unfair fail garna paudaina aaba, ramro step.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "negative",
+    "latency_seconds": 0.5560188293457031
+  },
+  {
+    "id": "FORMAL_016",
+    "domain": "formal_civic",
+    "text": "PAN card online generate garna Inland Revenue Department (IRD) ko server ekdum slow cha.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.5045528411865234
+  },
+  {
+    "id": "FORMAL_017",
+    "domain": "formal_civic",
+    "text": "Company registration online portal ma digital signature upload garna milena, error code 500 aauxa.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.5364179611206055
+  },
+  {
+    "id": "FORMAL_018",
+    "domain": "formal_civic",
+    "text": "Sarkari hospital ko OPD ticket online Nagarik App bata katera line basnu parena, great reform.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.4855358600616455
+  },
+  {
+    "id": "FORMAL_019",
+    "domain": "formal_civic",
+    "text": "Foreign degree equivalence garna Sanothimi ma k k documents physically submit garnu parcha?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4959747791290283
+  },
+  {
+    "id": "FORMAL_020",
+    "domain": "formal_civic",
+    "text": "Social Security Fund (SSF) claim claim portal ekdum complex cha, normal citizen le bujhnai sakdaina.",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.4711179733276367
+  },
+  {
+    "id": "FORMAL_021",
+    "domain": "formal_civic",
+    "text": "Birth certificate ma name change garna ward recommendation liyera DAO nai pugnu parne ho?",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "negative",
+    "latency_seconds": 0.48569226264953613
+  },
+  {
+    "id": "FORMAL_022",
+    "domain": "formal_civic",
+    "text": "Kathmandu Metropolitan City ko complain portal ma pothole report gareko 24 hours vitra patch garyo, impressive!",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "positive",
+    "latency_seconds": 0.5624382495880127
+  },
+  {
+    "id": "FORMAL_023",
+    "domain": "formal_civic",
+    "text": "No Objection Certificate (NOC) online verification verify bhayeko SMS aayo, aaba print garna milcha.",
+    "audited_truth": "positive",
+    "engaged_consensus": "positive",
+    "model_prediction": "neutral",
+    "latency_seconds": 0.4907701015472412
+  },
+  {
+    "id": "FORMAL_024",
+    "domain": "formal_civic",
+    "text": "Parliament building agadi ko protest le garda Maitighar route block cha, alternative bato linu hola.",
+    "audited_truth": "neutral",
+    "engaged_consensus": "neutral",
+    "model_prediction": "negative",
+    "latency_seconds": 0.4661099910736084
+  },
+  {
+    "id": "FORMAL_025",
+    "domain": "formal_civic",
+    "text": "Government website haru kina .gov.np domain ma HTTPS SSL certificate renew nagari expired chodchan?",
+    "audited_truth": "negative",
+    "engaged_consensus": "negative",
+    "model_prediction": "negative",
+    "latency_seconds": 0.507627010345459
+  }
+]

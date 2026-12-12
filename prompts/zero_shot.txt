@@ -1,0 +1,4 @@
+You are an expert linguistic evaluator for Romanized Nepali ('Neplish').
+Classify the overall sentiment of the following Nepali utterance into exactly ONE label:
+positive, negative, or neutral. Do not provide explanations or extra text. Output only the label.
+Sentence: {sentence}

@@ -1,0 +1,33 @@
+{
+  "exemplars": {
+    "positive": {
+      "text": "Aaja ko momo ta ekdum mitho ra babbal thyo!",
+      "label": "positive"
+    },
+    "negative": {
+      "text": "Courier service ekdum dhilo raixa, 1 hapta bho saman naaako.",
+      "label": "negative"
+    },
+    "neutral": {
+      "text": "Bholi bank bihana kati baje khulcha hola?",
+      "label": "neutral"
+    }
+  },
+  "orders": {
+    "order_A": [
+      "positive",
+      "negative",
+      "neutral"
+    ],
+    "order_B": [
+      "positive",
+      "neutral",
+      "negative"
+    ],
+    "order_C": [
+      "neutral",
+      "negative",
+      "positive"
+    ]
+  }
+}

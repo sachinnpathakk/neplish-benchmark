@@ -1,0 +1,127 @@
+================================================================================
+🇳🇵 NEPLISH-BENCH: HUMAN ANNOTATION STUDY
+================================================================================
+
+Hey bro! Help me out with this quick evaluation for a research study.
+Read each sentence below and label the overall emotion:
+  - Type '+' or 'pos' for POSITIVE (happy, excited, praising, good service)
+  - Type '-' or 'neg' for NEGATIVE (angry, frustrated, complaint, bad service, teasing)
+  - Type '0' or 'neu' for NEUTRAL (normal question, inquiry, informational statement)
+
+You can just copy-paste and fill the brackets, or send back your answers (e.g. 1: pos, 2: neg, etc.)!
+
+--------------------------------------------------------------------------------
+PART 1: CASUAL CHAT & SOCIAL (1 to 25)
+--------------------------------------------------------------------------------
+01. "Hijo ko football match kasto babbal thyo yaar, last second ma goal handiyo!"  --> [  ]
+02. "Kasto jhur weather aaja ta, katai niskinai man chaina."  --> [  ]
+03. "Bholi college paxi k cha ta plan bro? Chiya khana jane hoina?"  --> [  ]
+04. "Tero kura sunera haso uthyo malai, kasto hawa kura gareko budo."  --> [  ]
+05. "Congratulations bro! Dherai khusi lagyo tero success dekhera, party chaiyo hai."  --> [  ]
+06. "Aaja bihana bata light aune jane garera dimag kharab gari sakyo."  --> [  ]
+07. "Weekend ma Mustang tira ghumna jane sochdai chu, best route kasto hola?"  --> [  ]
+08. "Yo naya movie herna gako, paisa ra time duitai khera gayo, slow pacing thyo."  --> [  ]
+09. "Kasto ramro photo khicheko yaar, lighting ekdum natural raixa."  --> [  ]
+10. "Ghar bata hostel sarnu parla jasto cha, daily travel dherai thakaune bhayo."  --> [  ]
+11. "Khai malai ta kei thaha chaina, aafai bujh na ekchoti gayera."  --> [  ]
+12. "Euta solid gaming laptop recommend gara na under 1 lakh, mainly coding ko lagi pani."  --> [  ]
+13. "Tyo restaurant ko momo ta ekdum overrated thyo, jhol momo ma taste nai chaina."  --> [  ]
+14. "Aaja ko exam ta expect gare bhanda dherai sajilo aayo, sabai question milaye jasto cha."  --> [  ]
+15. "Sadhai traffic jam le garda 15 minute ko bato ma 1 ghanta lagcha, kasto saharo ho yo."  --> [  ]
+16. "Chiya khana jane bhaye 5:30 tira pasal agadi bhetau hai ta."  --> [  ]
+17. "Bhai tero presentation babbal bhayo aaja, confidence ekdum top notch thyo."  --> [  ]
+18. "Ratbhari sutnai sakina garmi le garda, fan le pani tatotato hawa matra falxa."  --> [  ]
+19. "Bhaneko bela ma kasaile reply gardaina, sabai aafnai dhun ma chan."  --> [  ]
+20. "Sasto ma ramro acoustic guitar kata paucha Kathmandu ma?"  --> [  ]
+21. "Mero sathi le naya bike kinecha, ride ma jane plan bandai cha aaba."  --> [  ]
+22. "Kasto bore bhairacha aaja ta, kunai ramro anime suggest gara na guys."  --> [  ]
+23. "Tyo naya coffee shop ko ambiance ekdum aesthetic cha, photo khichna perfect."  --> [  ]
+24. "Kati dherai assignment deko ho sem start huna sath, rest garne time nai bhayena."  --> [  ]
+25. "Aaja sanjha tira football khelnu parcha, dherai din bhayo ground nagako."  --> [  ]
+
+--------------------------------------------------------------------------------
+PART 2: E-COMMERCE & ONLINE SHOPPING (26 to 50)
+--------------------------------------------------------------------------------
+26. "Yo hoodie ko cloth quality ekdum premium cha, size perfectly fit bhayo."  --> [  ]
+27. "Photo ma dekheko bhanda real ma ekdum cheap plastic material raixa, don't buy."  --> [  ]
+28. "Delivery 2 din vitra aai pugyo, packaging ni safe thyo."  --> [  ]
+29. "Size change garna milcha ki mildaina? Mero lagi ali thulo bhayo."  --> [  ]
+30. "Price herda thikai cha, regular daily use ko lagi best option."  --> [  ]
+31. "Totally duplicate product pathaidiyo, original brand ko seal nai broken thyo."  --> [  ]
+32. "Sound quality ta babbal cha bass heavy geet haru sunna ko lagi."  --> [  ]
+33. "11.11 sale ma order gareko 15 din bhayo aaja samma dispatch nai bhayeko chaina."  --> [  ]
+34. "Seller ekdum genuine raixa, question sodheko 5 minute vitra clarify gardiyo."  --> [  ]
+35. "Warranty card ma stamp nai chaina, future ma claim kasari garne?"  --> [  ]
+36. "Cash on delivery available cha ki online payment compulsory ho?"  --> [  ]
+37. "Mero address ma delivery charge kati lagcha hola Pokhara ko lagi?"  --> [  ]
+38. "Return process garera paisa refund auna kati time lagcha normally?"  --> [  ]
+39. "Box open garera herda screen ma scratch thyo, replacement request haleko chu."  --> [  ]
+40. "Overpriced lagyo malai, New Road ko shop ma yo bhanda 500 sasto ma paucha."  --> [  ]
+41. "Color exactly picture ma jasto thyo tei aayo, finish ekdum clean cha."  --> [  ]
+42. "Battery backup ekdum poor raixa, 2 ghanta mai drain huncha."  --> [  ]
+43. "Kati din vitra exchange garna sakincha policy anusar?"  --> [  ]
+44. "Item genuine hoina bhane return garera 100% money back paucha?"  --> [  ]
+45. "Fabric ekdum soft cha, winter season ko lagi perfect buy bhayo."  --> [  ]
+46. "Customer service le order status update garna 3 din lagayo, very irresponsible."  --> [  ]
+47. "Packaging double bubble wrap garera pathako raixa, damage hune chance nai thena."  --> [  ]
+48. "Same model online ma 1200 cha, offline ma 1500 bhancha, worth it cha."  --> [  ]
+49. "Tyo shoes ko sole ek hapta mai ukkiyo, build quality ekdum poor."  --> [  ]
+50. "Voucher code apply garna mildaina raixa aaja, technical glitch ho ki expired bhayeko?"  --> [  ]
+
+--------------------------------------------------------------------------------
+PART 3: CUSTOMER SUPPORT & SERVICES (51 to 75)
+--------------------------------------------------------------------------------
+51. "Mero bank account bata paisa katisakyo tara ride booking cancel bhayo, refund kaile aauchha?"  --> [  ]
+52. "Customer service agent le ekdum politely help garnu bhayo, problem 10 minutes ma solve bhayo."  --> [  ]
+53. "ATM card block bhayo bhane unblock garna branch nai aaunu parcha ki mobile banking bata milcha?"  --> [  ]
+54. "Internet 3 din dekhi slow chalirahecha, call garda pani kasaile respond gardaina."  --> [  ]
+55. "Lalitpur area ma delivery available cha ki out of valley matra ho?"  --> [  ]
+56. "Rider le app ko bhanda extra 100 maagyo, complain register kasari garne?"  --> [  ]
+57. "KYC update garna form submit gareko 1 week bhayo, aaja samma verify bhayeko chaina."  --> [  ]
+58. "Mobile banking password reset garna OTP nai aaudaina, server issue ho?"  --> [  ]
+59. "Fiber wire break bhayeko thyo, technician le aayera 1 ghanta ma naya jodi diyo, thanks!"  --> [  ]
+60. "Transaction fail bhayo tara account bata balance katti bhayo, reversal kaile huncha?"  --> [  ]
+61. "Pathao car book gareko 20 minute samma rider aafnai thau ma basirakhyo, move nai garena."  --> [  ]
+62. "New router setup garna technician ghar mai aaidincha ki self-configure garnu parcha?"  --> [  ]
+63. "Mero flight reschedule garna agent le ekdum prompt help garyo, stress free bhayo."  --> [  ]
+64. "InDrive ma bid accept garepachi ride cancel gardiyo, warning point dinu parcha yesto lai."  --> [  ]
+65. "Khalti bata movie ticket book gareko cashback instant aayo, smooth service."  --> [  ]
+66. "Food delivery ma order wrong aayo, veg ko thau ma chicken pathaidiyo."  --> [  ]
+67. "Dollar card apply garna k k procedure follow garna parcha online?"  --> [  ]
+68. "Live chat agent le bot jastai automated copy-paste reply matra dincha, real person chaina?"  --> [  ]
+69. "Electricity bill payment garepachi bill status clear huna kati time lagcha NEA system ma?"  --> [  ]
+70. "App update garepachi crash bhairacha, login screen mai stuck huncha."  --> [  ]
+71. "Helpline ma call garda 25 minute hold ma rakhyo, last ma call nai katdiyo."  --> [  ]
+72. "Secondary secondary number change garna bank visit garnai parne ho?"  --> [  ]
+73. "Pathao rider le safe riding garyo, helmet pani clean thyo, great service."  --> [  ]
+74. "WorldLink ko NetTV app ma channel haru sabai buffering matra huncha, please fix."  --> [  ]
+75. "Account statement email ma send garna request kasari pathaune?"  --> [  ]
+
+--------------------------------------------------------------------------------
+PART 4: CIVIC & GOVERNMENT SERVICES (76 to 100)
+--------------------------------------------------------------------------------
+76. "Rastriya Parichayapatra (NID) biometric verification ko lagi k k documents submit garna parcha hola?"  --> [  ]
+77. "Ward office ko online portal ma tax payment verify bhayeko official receipt print garna sakiyo."  --> [  ]
+78. "Server down bhayera aaja din bhari kunai pani sarkari kaam huna sakena, ekdum frustrating thyo."  --> [  ]
+79. "Driving license renew garne online date kaile khulcha hola janakari paam na."  --> [  ]
+80. "Nagarikta ma spelling mistake bhako le NID ma mismatch dekhayo, correction process k ho?"  --> [  ]
+81. "Smart driving license print bhayera auna 2 barsa lagyo, kasto slow administration ho."  --> [  ]
+82. "Passport department ma e-passport verification ekdum systematically organize gareko raixa, line fast thyo."  --> [  ]
+83. "TU ko transcript nikalna aaja pani token line ma 4 ghanta basnu paryo, digitize kaile garne?"  --> [  ]
+84. "Police clearance report online portal bata apply gareko 3 din mai verify bhayera download garna milyo."  --> [  ]
+85. "Online appointment date booking garda sabai slot 10 second mai full dekhaucha, error ho ki setting?"  --> [  ]
+86. "Nagarik App ma citizenship ra license details link bhayo, aaba physical card boknu pardaina."  --> [  ]
+87. "Marriage registration ko lagi online form kata bata bharna sakincha?"  --> [  ]
+88. "Malpot karyalaya ma aaja pani ghus bina kaam aagadi badhdaina, digitalization naam matra ko raixa."  --> [  ]
+89. "Voter ID card banauna ward office ma bihana kati baje dekhi token distribution huncha?"  --> [  ]
+90. "Yatayat karyalaya ko trial track ma camera monitoring bhayeko le unfair fail garna paudaina aaba, ramro step."  --> [  ]
+91. "PAN card online generate garna Inland Revenue Department (IRD) ko server ekdum slow cha."  --> [  ]
+92. "Company registration online portal ma digital signature upload garna milena, error code 500 aauxa."  --> [  ]
+93. "Sarkari hospital ko OPD ticket online Nagarik App bata katera line basnu parena, great reform."  --> [  ]
+94. "Foreign degree equivalence garna Sanothimi ma k k documents physically submit garnu parcha?"  --> [  ]
+95. "Social Security Fund (SSF) claim claim portal ekdum complex cha, normal citizen le bujhnai sakdaina."  --> [  ]
+96. "Birth certificate ma name change garna ward recommendation liyera DAO nai pugnu parne ho?"  --> [  ]
+97. "Kathmandu Metropolitan City ko complain portal ma pothole report gareko 24 hours vitra patch garyo, impressive!"  --> [  ]
+98. "No Objection Certificate (NOC) online verification verify bhayeko SMS aayo, aaba print garna milcha."  --> [  ]
+99. "Parliament building agadi ko protest le garda Maitighar route block cha, alternative bato linu hola."  --> [  ]
+100. "Government website haru kina .gov.np domain ma HTTPS SSL certificate renew nagari expired chodchan?"  --> [  ]

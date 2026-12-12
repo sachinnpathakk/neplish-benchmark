@@ -1,0 +1,1793 @@
+[
+  {
+    "id": "CHAT_001",
+    "domain": "casual_chat",
+    "text": "Hijo ko football match kasto babbal thyo yaar, last second ma goal handiyo!",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/Nepal / r/NepalSocial)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/weekend_sports_discussion/",
+    "context": "Post-match discussion thread about European football weekend games.",
+    "linguistic_notes": "Slang 'babbal' (awesome), 'handiyo' (verb inflection), English 'football match', 'last second', 'goal'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 5,
+      "neutral": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_002",
+    "domain": "casual_chat",
+    "text": "Kasto jhur weather aaja ta, katai niskinai man chaina.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/kathmandu_weather_winter_rant/",
+    "context": "User complaining about smoggy and gloomy winter weather in Kathmandu Valley.",
+    "linguistic_notes": "Colloquial 'jhur' (boring/awful), 'niskinai' (emphasis marker '-nai').",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 3,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "CHAT_003",
+    "domain": "casual_chat",
+    "text": "Bholi college paxi k cha ta plan bro? Chiya khana jane hoina?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Reddit (r/NepalSocial)",
+    "url_reference": "https://www.reddit.com/r/NepalSocial/comments/evening_chit_chat_thread/",
+    "context": "Casual evening thread asking friends or community members about hanging out after classes.",
+    "linguistic_notes": "Tag question 'hoina?' with English loan 'college', 'plan', 'bro'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "positive": 3,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "CHAT_004",
+    "domain": "casual_chat",
+    "text": "Tero kura sunera haso uthyo malai, kasto hawa kura gareko budo.",
+    "sentiment": "negative",
+    "sub_intent": "banter",
+    "source_platform": "Reddit (r/NepalSocial)",
+    "url_reference": "https://www.reddit.com/r/NepalSocial/comments/funny_encounter_in_bus/",
+    "context": "Friendly disagreement and playful teasing in response to someone's unrealistic story.",
+    "linguistic_notes": "Slang 'hawa kura' (nonsense) and affectionate address 'budo' (pal/buddy).",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 4,
+      "neutral": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_005",
+    "domain": "casual_chat",
+    "text": "Congratulations bro! Dherai khusi lagyo tero success dekhera, party chaiyo hai.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/finally_got_visa_granted/",
+    "context": "Congratulating a user who shared good news about graduating or getting a scholarship.",
+    "linguistic_notes": "Warm conversational tone with imperative expectation 'party chaiyo hai'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 6
+    },
+    "agreement_ratio": "6/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_006",
+    "domain": "casual_chat",
+    "text": "Aaja bihana bata light aune jane garera dimag kharab gari sakyo.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/power_tripping_in_kathmandu/",
+    "context": "Rant about intermittent power cuts (tripping) interrupting home study.",
+    "linguistic_notes": "Idiom 'dimag kharab gari sakyo' (driving me crazy) with English 'light'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "neutral": 2,
+      "negative": 3,
+      "positive": 1
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_007",
+    "domain": "casual_chat",
+    "text": "Weekend ma Mustang tira ghumna jane sochdai chu, best route kasto hola?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/travel_advice_mustang_itinerary/",
+    "context": "Seeking travel suggestions and road condition advice for a road trip.",
+    "linguistic_notes": "Future continuous 'sochdai chu' with English 'weekend', 'route'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "positive": 3,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "CHAT_008",
+    "domain": "casual_chat",
+    "text": "Yo naya movie herna gako, paisa ra time duitai khera gayo, slow pacing thyo.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/NepalSocial)",
+    "url_reference": "https://www.reddit.com/r/NepalSocial/comments/latest_nepali_cinema_review/",
+    "context": "Unfavorable review of a newly released movie in local theatres.",
+    "linguistic_notes": "Idiomatic 'paisa ra time khera gayo' (waste of time and money).",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 5,
+      "neutral": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_009",
+    "domain": "casual_chat",
+    "text": "Kasto ramro photo khicheko yaar, lighting ekdum natural raixa.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/NepalSocial)",
+    "url_reference": "https://www.reddit.com/r/NepalSocial/comments/sunset_shot_nagarkot/",
+    "context": "Complimenting someone's photography of a sunset in Nagarkot.",
+    "linguistic_notes": "Mirative suffix '-raixa' indicating pleasant surprise upon viewing.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 3,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "CHAT_010",
+    "domain": "casual_chat",
+    "text": "Ghar bata hostel sarnu parla jasto cha, daily travel dherai thakaune bhayo.",
+    "sentiment": "neutral",
+    "sub_intent": "advice",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/commuting_vs_hostel_life/",
+    "context": "Discussing trade-offs between long daily commutes and staying in a private hostel.",
+    "linguistic_notes": "Modal verb phrase 'sarnu parla jasto cha' (seems like I'll have to move).",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "negative": 1,
+      "positive": 2,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_011",
+    "domain": "casual_chat",
+    "text": "Khai malai ta kei thaha chaina, aafai bujh na ekchoti gayera.",
+    "sentiment": "neutral",
+    "sub_intent": "banter",
+    "source_platform": "Reddit (r/NepalSocial)",
+    "url_reference": "https://www.reddit.com/r/NepalSocial/comments/random_queries_thread/",
+    "context": "Offhand reply to a vague question, encouraging the poster to check for themselves.",
+    "linguistic_notes": "Hesitation marker 'khai' (well/who knows) with informal imperative 'bujh na'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 5,
+      "positive": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_012",
+    "domain": "casual_chat",
+    "text": "Euta solid gaming laptop recommend gara na under 1 lakh, mainly coding ko lagi pani.",
+    "sentiment": "positive",
+    "sub_intent": "inquiry",
+    "source_platform": "Reddit (r/technepal)",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/laptop_budget_recommendation_nepal/",
+    "context": "Seeking gadget recommendations within a strict budget constraint in Nepal.",
+    "linguistic_notes": "Mixed sentence with 'under 1 lakh', 'solid gaming laptop', 'mainly coding'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "positive": 4,
+      "neutral": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_013",
+    "domain": "casual_chat",
+    "text": "Tyo restaurant ko momo ta ekdum overrated thyo, jhol momo ma taste nai chaina.",
+    "sentiment": "neutral",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/most_overrated_food_spots_in_ktm/",
+    "context": "Criticizing a famous food joint in Kathmandu hyped on Instagram.",
+    "linguistic_notes": "Culinary terms 'jhol momo' with English loan 'overrated'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "neutral": 6
+    },
+    "agreement_ratio": "6/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_014",
+    "domain": "casual_chat",
+    "text": "Aaja ko exam ta expect gare bhanda dherai sajilo aayo, sabai question milaye jasto cha.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/board_exam_post_discussion/",
+    "context": "Student expressing relief after completing a board/semester paper.",
+    "linguistic_notes": "Comparative phrase 'expect gare bhanda' (better than expected).",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 6
+    },
+    "agreement_ratio": "6/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_015",
+    "domain": "casual_chat",
+    "text": "Sadhai traffic jam le garda 15 minute ko bato ma 1 ghanta lagcha, kasto saharo ho yo.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/koteshwor_traffic_nightmare/",
+    "context": "Venting frustration about severe peak-hour bottlenecks in Koteshwor / Kalanki.",
+    "linguistic_notes": "Rhetorical frustration 'kasto saharo ho yo' (what kind of city is this).",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "neutral": 3,
+      "negative": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "CHAT_016",
+    "domain": "casual_chat",
+    "text": "Chiya khana jane bhaye 5:30 tira pasal agadi bhetau hai ta.",
+    "sentiment": "positive",
+    "sub_intent": "banter",
+    "source_platform": "Reddit (r/NepalSocial)",
+    "url_reference": "https://www.reddit.com/r/NepalSocial/comments/meetup_plans_patandurbar/",
+    "context": "Arranging a casual tea meetup at a local tea stall.",
+    "linguistic_notes": "Conditional 'jane bhaye' with tag agreement 'hai ta'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "positive": 4,
+      "neutral": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_017",
+    "domain": "casual_chat",
+    "text": "Bhai tero presentation babbal bhayo aaja, confidence ekdum top notch thyo.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/NepalSocial)",
+    "url_reference": "https://www.reddit.com/r/NepalSocial/comments/college_symposium_feedback/",
+    "context": "Encouraging a junior or classmate after their stage presentation.",
+    "linguistic_notes": "Friendly address 'bhai' with 'top notch' and 'babbal'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 4,
+      "neutral": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_018",
+    "domain": "casual_chat",
+    "text": "Ratbhari sutnai sakina garmi le garda, fan le pani tatotato hawa matra falxa.",
+    "sentiment": "neutral",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/terai_heatwave_experience/",
+    "context": "Discussing summer heat and load-shedding struggles in the Terai region.",
+    "linguistic_notes": "Reduplicated adjective 'tatotato' (scorching) and dialect verb 'falxa' (throws).",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "neutral": 4,
+      "negative": 1,
+      "positive": 1
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_019",
+    "domain": "casual_chat",
+    "text": "Bhaneko bela ma kasaile reply gardaina, sabai aafnai dhun ma chan.",
+    "sentiment": "neutral",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/NepalSocial)",
+    "url_reference": "https://www.reddit.com/r/NepalSocial/comments/late_replies_friend_circle/",
+    "context": "Venting about friends not replying in group chats.",
+    "linguistic_notes": "Idiom 'aafnai dhun ma' (in their own world/oblivious).",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 1,
+      "neutral": 5
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_020",
+    "domain": "casual_chat",
+    "text": "Sasto ma ramro acoustic guitar kata paucha Kathmandu ma?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/beginner_guitar_shop_nepal/",
+    "context": "Music student asking for budget guitar shops around New Road or Pulchowk.",
+    "linguistic_notes": "Locative 'kata paucha' with product spec 'acoustic guitar'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "positive": 2,
+      "neutral": 4
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_021",
+    "domain": "casual_chat",
+    "text": "Mero sathi le naya bike kinecha, ride ma jane plan bandai cha aaba.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/NepalSocial)",
+    "url_reference": "https://www.reddit.com/r/NepalSocial/comments/weekend_bike_ride_destinations/",
+    "context": "Excitement about a friend getting a new two-wheeler for highway tours.",
+    "linguistic_notes": "Inchoative aspect 'plan bandai cha' (plan is forming).",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 4,
+      "neutral": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_022",
+    "domain": "casual_chat",
+    "text": "Kasto bore bhairacha aaja ta, kunai ramro anime suggest gara na guys.",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Reddit (r/NepalSocial)",
+    "url_reference": "https://www.reddit.com/r/NepalSocial/comments/anime_recommendation_weekend/",
+    "context": "Asking the community for anime or series recommendations to pass the time.",
+    "linguistic_notes": "State description 'bore bhairacha' with vocative 'guys'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "positive": 3,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "CHAT_023",
+    "domain": "casual_chat",
+    "text": "Tyo naya coffee shop ko ambiance ekdum aesthetic cha, photo khichna perfect.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/aesthetic_cafes_jhamsikhel/",
+    "context": "Reviewing a trendy café in Jhamsikhel for study and photography.",
+    "linguistic_notes": "Trendy modern buzzwords 'ambiance', 'aesthetic', 'perfect'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 4,
+      "neutral": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_024",
+    "domain": "casual_chat",
+    "text": "Kati dherai assignment deko ho sem start huna sath, rest garne time nai bhayena.",
+    "sentiment": "neutral",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/tu_engineering_workload/",
+    "context": "University student venting about sudden heavy assignment workload.",
+    "linguistic_notes": "Temporal suffix '-sath' (as soon as) with English 'assignment', 'rest'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "neutral": 4,
+      "negative": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CHAT_025",
+    "domain": "casual_chat",
+    "text": "Aaja sanjha tira football khelnu parcha, dherai din bhayo ground nagako.",
+    "sentiment": "positive",
+    "sub_intent": "banter",
+    "source_platform": "Reddit (r/NepalSocial)",
+    "url_reference": "https://www.reddit.com/r/NepalSocial/comments/futsal_group_invitations/",
+    "context": "Reconnecting with friends for recreational sports / futsal.",
+    "linguistic_notes": "Obligative mood 'khelnu parcha' expressing keen desire.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "positive": 4,
+      "neutral": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_001",
+    "domain": "ecommerce",
+    "text": "Yo hoodie ko cloth quality ekdum premium cha, size perfectly fit bhayo.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Daraz Nepal / r/Nepal",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/daraz_clothing_reviews/",
+    "context": "Customer review on an online clothing store purchase.",
+    "linguistic_notes": "Positive appraisal using English loans 'cloth quality', 'premium', 'fit'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 5,
+      "neutral": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_002",
+    "domain": "ecommerce",
+    "text": "Photo ma dekheko bhanda real ma ekdum cheap plastic material raixa, don't buy.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Daraz Nepal / r/technepal",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/fake_gadgets_daraz_experience/",
+    "context": "Warning buyers about a cheap counterfeit mobile stand.",
+    "linguistic_notes": "Contrastive marker 'bhanda' with explicit negative warning 'don't buy'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 4,
+      "neutral": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_003",
+    "domain": "ecommerce",
+    "text": "Delivery 2 din vitra aai pugyo, packaging ni safe thyo.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Daraz Nepal Review Archive",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/daraz_delivery_speed_experience/",
+    "context": "Product review praising fast logistics turnaround.",
+    "linguistic_notes": "Logistics feedback combining time period '2 din vitra' with 'packaging safe'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 5,
+      "neutral": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_004",
+    "domain": "ecommerce",
+    "text": "Size change garna milcha ki mildaina? Mero lagi ali thulo bhayo.",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Daraz Seller Q&A",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/daraz_return_exchange_policy/",
+    "context": "Customer asking seller whether size replacement is supported.",
+    "linguistic_notes": "Standard polar question 'milcha ki mildaina?'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 6
+    },
+    "agreement_ratio": "6/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_005",
+    "domain": "ecommerce",
+    "text": "Price herda thikai cha, regular daily use ko lagi best option.",
+    "sentiment": "neutral",
+    "sub_intent": "praise",
+    "source_platform": "Daraz Nepal Reviews",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/budget_headphones_recommendation/",
+    "context": "Value-for-money assessment of budget earphones.",
+    "linguistic_notes": "Pragmatic moderation 'thikai cha' paired with decisive 'best option'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 2,
+      "neutral": 4
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_006",
+    "domain": "ecommerce",
+    "text": "Totally duplicate product pathaidiyo, original brand ko seal nai broken thyo.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/received_fake_skincare_daraz/",
+    "context": "Complaint regarding fake cosmetic / skincare item delivered with tampered seal.",
+    "linguistic_notes": "Strong grievance terms 'duplicate', 'seal broken' with causative 'pathaidiyo'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 5,
+      "neutral": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_007",
+    "domain": "ecommerce",
+    "text": "Sound quality ta babbal cha bass heavy geet haru sunna ko lagi.",
+    "sentiment": "neutral",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/technepal)",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/budget_bluetooth_speaker_review/",
+    "context": "Tech review for a portable Bluetooth speaker.",
+    "linguistic_notes": "Slang appraisal 'babbal cha' with audio jargon 'bass heavy'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 1,
+      "negative": 1,
+      "neutral": 4
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_008",
+    "domain": "ecommerce",
+    "text": "11.11 sale ma order gareko 15 din bhayo aaja samma dispatch nai bhayeko chaina.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/daraz_1111_order_delay_megathread/",
+    "context": "Customer frustrated by mega-campaign order backlog during major sales.",
+    "linguistic_notes": "Temporal calculation '15 din bhayo' with negative particle 'nai bhayeko chaina'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 4,
+      "positive": 1,
+      "neutral": 1
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_009",
+    "domain": "ecommerce",
+    "text": "Seller ekdum genuine raixa, question sodheko 5 minute vitra clarify gardiyo.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Daraz Community Discussion",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/good_sellers_on_daraz/",
+    "context": "Applauding a responsive third-party merchant on an e-commerce platform.",
+    "linguistic_notes": "Positive adjective 'genuine raixa' with swift resolution '5 minute vitra'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "neutral": 2,
+      "positive": 4
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_010",
+    "domain": "ecommerce",
+    "text": "Warranty card ma stamp nai chaina, future ma claim kasari garne?",
+    "sentiment": "neutral",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/technepal)",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/gadget_warranty_claim_issues/",
+    "context": "Buyer received an appliance without an authorized merchant stamp on the warranty sheet.",
+    "linguistic_notes": "Interrogative grievance 'claim kasari garne' (how do I claim?).",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "neutral": 4,
+      "negative": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_011",
+    "domain": "ecommerce",
+    "text": "Cash on delivery available cha ki online payment compulsory ho?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Facebook Marketplace / Daraz Q&A",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/buying_from_instagram_stores_cod/",
+    "context": "Prospective buyer checking accepted payment modalities.",
+    "linguistic_notes": "Contrastive terms 'cash on delivery' vs 'compulsory online payment'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 5,
+      "positive": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_012",
+    "domain": "ecommerce",
+    "text": "Mero address ma delivery charge kati lagcha hola Pokhara ko lagi?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "SastoDeal / Daraz Help",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/outside_valley_shipping_rates/",
+    "context": "Inquiring about regional courier shipping rates outside Kathmandu.",
+    "linguistic_notes": "Polite inquiry 'kati lagcha hola' with location 'Pokhara'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 6
+    },
+    "agreement_ratio": "6/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_013",
+    "domain": "ecommerce",
+    "text": "Return process garera paisa refund auna kati time lagcha normally?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/daraz_refund_timeline_experience/",
+    "context": "Inquiring about turnaround time for bank or wallet refunds after returning an item.",
+    "linguistic_notes": "Compound procedural term 'return process garera'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 6
+    },
+    "agreement_ratio": "6/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_014",
+    "domain": "ecommerce",
+    "text": "Box open garera herda screen ma scratch thyo, replacement request haleko chu.",
+    "sentiment": "neutral",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/technepal)",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/damaged_tablet_on_arrival/",
+    "context": "Buyer discovering cosmetic screen damage upon unboxing a tablet.",
+    "linguistic_notes": "Past participial sequence 'open garera herda' with English 'scratch'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "neutral": 6
+    },
+    "agreement_ratio": "6/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_015",
+    "domain": "ecommerce",
+    "text": "Overpriced lagyo malai, New Road ko shop ma yo bhanda 500 sasto ma paucha.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/online_vs_offline_shopping_ktm/",
+    "context": "Comparing online marketplace prices against physical wholesale markets in New Road.",
+    "linguistic_notes": "Comparative economic grievance 'yo bhanda 500 sasto ma'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 4,
+      "neutral": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_016",
+    "domain": "ecommerce",
+    "text": "Color exactly picture ma jasto thyo tei aayo, finish ekdum clean cha.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Daraz Product Feedback",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/genuine_online_stores_nepal/",
+    "context": "Satisfied review stating the received shoe color matches catalog photos.",
+    "linguistic_notes": "Correlative accuracy match 'jasto thyo tei aayo' (it came exactly as shown).",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 5,
+      "neutral": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_017",
+    "domain": "ecommerce",
+    "text": "Battery backup ekdum poor raixa, 2 ghanta mai drain huncha.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/technepal)",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/cheap_smartwatch_battery_disaster/",
+    "context": "Disappointed review of a budget smartwatch with terrible battery life.",
+    "linguistic_notes": "Technical failure evaluation '2 ghanta mai drain huncha'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 4,
+      "neutral": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_018",
+    "domain": "ecommerce",
+    "text": "Kati din vitra exchange garna sakincha policy anusar?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Daraz Customer Care",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/daraz_7_day_return_window/",
+    "context": "Asking about statutory or platform return windows (e.g. 7-day or 14-day policy).",
+    "linguistic_notes": "Formal inquiry 'policy anusar' (according to policy).",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 5,
+      "positive": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_019",
+    "domain": "ecommerce",
+    "text": "Item genuine hoina bhane return garera 100% money back paucha?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Daraz Mall Inquiries",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/darazmall_authenticity_guarantee/",
+    "context": "Customer validating platform guarantees regarding counterfeit items.",
+    "linguistic_notes": "Conditional doubt 'genuine hoina bhane' (if it's not genuine).",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 5,
+      "positive": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_020",
+    "domain": "ecommerce",
+    "text": "Fabric ekdum soft cha, winter season ko lagi perfect buy bhayo.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Instagram Store Feedback",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/best_winter_jackets_ktm/",
+    "context": "Positive review of a winter fleece jacket.",
+    "linguistic_notes": "Enthusiastic endorsement 'perfect buy bhayo'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 5,
+      "neutral": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_021",
+    "domain": "ecommerce",
+    "text": "Customer service le order status update garna 3 din lagayo, very irresponsible.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Daraz Trustpilot Archive",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/daraz_unresponsive_seller_rant/",
+    "context": "Expressing anger over unresponsive merchant ticketing.",
+    "linguistic_notes": "Direct moral criticism 'very irresponsible' mixed with 'lagayo'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 5,
+      "neutral": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_022",
+    "domain": "ecommerce",
+    "text": "Packaging double bubble wrap garera pathako raixa, damage hune chance nai thena.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/technepal)",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/pc_parts_shipping_experience/",
+    "context": "Commending secure shipping for fragile computer hardware components.",
+    "linguistic_notes": "Technical shipping praise 'double bubble wrap' with certainty 'thena'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 5,
+      "neutral": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_023",
+    "domain": "ecommerce",
+    "text": "Same model online ma 1200 cha, offline ma 1500 bhancha, worth it cha.",
+    "sentiment": "neutral",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/smart_shopping_nepal/",
+    "context": "Customer noting a significant price discount found online over physical shops.",
+    "linguistic_notes": "Price comparison with conclusion 'worth it cha'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 2,
+      "neutral": 4
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_024",
+    "domain": "ecommerce",
+    "text": "Tyo shoes ko sole ek hapta mai ukkiyo, build quality ekdum poor.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/goldstar_vs_imported_shoes/",
+    "context": "Complaint about shoe sole separating after just one week of light wear.",
+    "linguistic_notes": "Specific failure verb 'sole ukkiyo' (sole peeled off).",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 4,
+      "positive": 1,
+      "neutral": 1
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "ECOM_025",
+    "domain": "ecommerce",
+    "text": "Voucher code apply garna mildaina raixa aaja, technical glitch ho ki expired bhayeko?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Daraz Community Forum",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/daraz_promo_code_not_working/",
+    "context": "User asking why a checkout discount coupon failed to apply.",
+    "linguistic_notes": "Dual hypothesis question 'technical glitch ho ki expired bhayeko?'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 4,
+      "negative": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_001",
+    "domain": "customer_support",
+    "text": "Mero bank account bata paisa katisakyo tara ride booking cancel bhayo, refund kaile aauchha?",
+    "sentiment": "neutral",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal / Pathao Support)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/pathao_money_deducted_ride_cancelled/",
+    "context": "Rider grievance regarding money debited from digital wallet despite cancelled trip.",
+    "linguistic_notes": "Urgent financial inquiry 'refund kaile aauchha?' with 'paisa katisakyo'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "neutral": 5,
+      "negative": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_002",
+    "domain": "customer_support",
+    "text": "Customer service agent le ekdum politely help garnu bhayo, problem 10 minutes ma solve bhayo.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Twitter/X (@NabilBank / @eSewaNepal)",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/banks_with_good_customer_support/",
+    "context": "Praising prompt and polite resolution from bank telephone support.",
+    "linguistic_notes": "Respectful honorifics 'help garnu bhayo' with quantitative speed '10 minutes'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 5,
+      "neutral": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_003",
+    "domain": "customer_support",
+    "text": "ATM card block bhayo bhane unblock garna branch nai aaunu parcha ki mobile banking bata milcha?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Reddit (r/technepal)",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/nic_asia_card_blocked_fix/",
+    "context": "Cardholder asking whether physical branch presence is required to reset PIN / unblock.",
+    "linguistic_notes": "Procedural alternatives 'branch nai aaunu parcha ki mobile banking bata milcha?'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 4,
+      "positive": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_004",
+    "domain": "customer_support",
+    "text": "Internet 3 din dekhi slow chalirahecha, call garda pani kasaile respond gardaina.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/technepal - WorldLink / Vianet)",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/worldlink_slow_ping_unresponsive_support/",
+    "context": "Persistent broadband disruption complaint with unhelpful helpline support.",
+    "linguistic_notes": "Duration emphasis '3 din dekhi' with unresponsiveness 'kasaile respond gardaina'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 4,
+      "neutral": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_005",
+    "domain": "customer_support",
+    "text": "Lalitpur area ma delivery available cha ki out of valley matra ho?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Pathao Food / Foodmandu Support",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/late_night_delivery_lalitpur/",
+    "context": "Checking service geographical coverage for food courier service.",
+    "linguistic_notes": "Territorial demarcation 'out of valley matra ho?'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 6
+    },
+    "agreement_ratio": "6/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_006",
+    "domain": "customer_support",
+    "text": "Rider le app ko bhanda extra 100 maagyo, complain register kasari garne?",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/indrive_offline_bargaining_scam/",
+    "context": "Reporting fare extortion / offline surcharge demanded by an InDrive or Pathao rider.",
+    "linguistic_notes": "Regulatory grievance 'extra 100 maagyo' with 'complain register kasari garne?'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "neutral": 3,
+      "negative": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "CS_007",
+    "domain": "customer_support",
+    "text": "KYC update garna form submit gareko 1 week bhayo, aaja samma verify bhayeko chaina.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "eSewa / Khalti User Forum",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/esewa_kyc_verification_delay/",
+    "context": "Digital wallet user complaining about prolonged identity document verification delays.",
+    "linguistic_notes": "Compliance terminology 'KYC update' with timeframe '1 week bhayo'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 3,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "CS_008",
+    "domain": "customer_support",
+    "text": "Mobile banking password reset garna OTP nai aaudaina, server issue ho?",
+    "sentiment": "neutral",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/technepal)",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/fonepay_otp_sms_delays/",
+    "context": "SMS gateway failure causing user to get locked out of online banking.",
+    "linguistic_notes": "Technical failure inquiry 'OTP nai aaudaina, server issue ho?'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "neutral": 6
+    },
+    "agreement_ratio": "6/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_009",
+    "domain": "customer_support",
+    "text": "Fiber wire break bhayeko thyo, technician le aayera 1 ghanta ma naya jodi diyo, thanks!",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "WorldLink Facebook Community",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/isp_field_technician_fast_fix/",
+    "context": "Praising rapid on-site optical fiber splicing and repair.",
+    "linguistic_notes": "Hardware problem resolved 'naya jodi diyo' with gratitude 'thanks!'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 5,
+      "neutral": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_010",
+    "domain": "customer_support",
+    "text": "Transaction fail bhayo tara account bata balance katti bhayo, reversal kaile huncha?",
+    "sentiment": "neutral",
+    "sub_intent": "complaint",
+    "source_platform": "Fonepay / ConnectIPS Support",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/connectips_failed_transaction_deduction/",
+    "context": "Inter-bank funds transfer debited from sender but uncredited to receiver.",
+    "linguistic_notes": "Banking jargon 'reversal kaile huncha?' with 'balance katti bhayo'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "neutral": 4,
+      "negative": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_011",
+    "domain": "customer_support",
+    "text": "Pathao car book gareko 20 minute samma rider aafnai thau ma basirakhyo, move nai garena.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/pathao_driver_refusing_to_cancel/",
+    "context": "Driver waiting out the passenger to force passenger-side cancellation penalty.",
+    "linguistic_notes": "Behavioral complaint 'move nai garena' with 'aafnai thau ma basirakhyo'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 4,
+      "neutral": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_012",
+    "domain": "customer_support",
+    "text": "New router setup garna technician ghar mai aaidincha ki self-configure garnu parcha?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Vianet Support Community",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/new_isp_installation_procedure/",
+    "context": "New broadband subscriber asking about installation protocol.",
+    "linguistic_notes": "Service delivery question 'technician ghar mai aaidincha ki self-configure?'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 6
+    },
+    "agreement_ratio": "6/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_013",
+    "domain": "customer_support",
+    "text": "Mero flight reschedule garna agent le ekdum prompt help garyo, stress free bhayo.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Buddha Air / Yeti Airlines Support",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/domestic_flight_cancellation_refunds/",
+    "context": "Traveler expressing satisfaction with domestic airline ticketing support.",
+    "linguistic_notes": "Relief expression 'stress free bhayo' with 'prompt help garyo'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 3,
+      "neutral": 2,
+      "negative": 1
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_014",
+    "domain": "customer_support",
+    "text": "InDrive ma bid accept garepachi ride cancel gardiyo, warning point dinu parcha yesto lai.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/indrive_drivers_cancelling_after_acceptance/",
+    "context": "User calling for disciplinary measures against drivers who flake after accepting bids.",
+    "linguistic_notes": "Punitive recommendation 'warning point dinu parcha yesto lai'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 4,
+      "neutral": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_015",
+    "domain": "customer_support",
+    "text": "Khalti bata movie ticket book gareko cashback instant aayo, smooth service.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Twitter/X (@KhaltiOfficial)",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/best_fintech_wallet_nepal/",
+    "context": "Fintech promotional transaction praise for instantaneous cashback credit.",
+    "linguistic_notes": "Service praise 'smooth service' with fintech term 'instant cashback'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 5,
+      "neutral": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_016",
+    "domain": "customer_support",
+    "text": "Food delivery ma order wrong aayo, veg ko thau ma chicken pathaidiyo.",
+    "sentiment": "neutral",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal - Food Delivery)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/foodmandu_wrong_item_delivered/",
+    "context": "Dietary violation grievance caused by incorrect kitchen packing.",
+    "linguistic_notes": "Discrepancy assertion 'veg ko thau ma chicken pathaidiyo'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 2,
+      "neutral": 4
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_017",
+    "domain": "customer_support",
+    "text": "Dollar card apply garna k k procedure follow garna parcha online?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Reddit (r/technepal)",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/dollar_prepaid_card_application_process/",
+    "context": "Inquiring about issuing requirements for NRB $500 international prepaid card.",
+    "linguistic_notes": "Fintech spec 'dollar card apply garna' with 'procedure follow'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 5,
+      "positive": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_018",
+    "domain": "customer_support",
+    "text": "Live chat agent le bot jastai automated copy-paste reply matra dincha, real person chaina?",
+    "sentiment": "neutral",
+    "sub_intent": "complaint",
+    "source_platform": "Daraz / eSewa Customer Chat",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/ai_bots_ruining_customer_service/",
+    "context": "Customer annoyed with unhelpful boilerplate responses from automated customer service bots.",
+    "linguistic_notes": "Human escalation request 'real person chaina?' with 'copy-paste reply'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "neutral": 4,
+      "negative": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_019",
+    "domain": "customer_support",
+    "text": "Electricity bill payment garepachi bill status clear huna kati time lagcha NEA system ma?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "NEA Online Payment Discussion",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/nea_bill_online_payment_sync/",
+    "context": "Asking about database synchronization latency between private wallets and NEA billing.",
+    "linguistic_notes": "Institutional acronym 'NEA system' with 'bill status clear huna'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 5,
+      "negative": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_020",
+    "domain": "customer_support",
+    "text": "App update garepachi crash bhairacha, login screen mai stuck huncha.",
+    "sentiment": "neutral",
+    "sub_intent": "complaint",
+    "source_platform": "Google Play Store Nepal Reviews",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/nepali_banking_apps_buggy_update/",
+    "context": "Bug report regarding broken mobile app release freezing on initial splash screen.",
+    "linguistic_notes": "Software bug description 'login screen mai stuck huncha'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 2,
+      "neutral": 4
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_021",
+    "domain": "customer_support",
+    "text": "Helpline ma call garda 25 minute hold ma rakhyo, last ma call nai katdiyo.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/technepal - NTC / Ncell)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/telecom_customer_care_hold_times/",
+    "context": "Extremely bad call center experience with involuntary disconnection after long hold.",
+    "linguistic_notes": "Frustrating sequence 'hold ma rakhyo, last ma call nai katdiyo'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 5,
+      "neutral": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_022",
+    "domain": "customer_support",
+    "text": "Secondary secondary number change garna bank visit garnai parne ho?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Banking Q&A Nepal",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/change_registered_mobile_number_bank/",
+    "context": "Verifying security protocols around changing registered mobile banking contact numbers.",
+    "linguistic_notes": "Mandatory query 'bank visit garnai parne ho?'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 6
+    },
+    "agreement_ratio": "6/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_023",
+    "domain": "customer_support",
+    "text": "Pathao rider le safe riding garyo, helmet pani clean thyo, great service.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Pathao Rider Review",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/appreciating_good_pathao_riders/",
+    "context": "Complimenting safe driving habits and hygiene adherence by two-wheeler commuter.",
+    "linguistic_notes": "Safety praise 'safe riding garyo, helmet clean thyo'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 5,
+      "neutral": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_024",
+    "domain": "customer_support",
+    "text": "WorldLink ko NetTV app ma channel haru sabai buffering matra huncha, please fix.",
+    "sentiment": "neutral",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/technepal)",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/nettv_buffering_issues_worldlink/",
+    "context": "IPTV stream stuttering and buffering on local provider platform.",
+    "linguistic_notes": "Streaming defect 'buffering matra huncha' with plea 'please fix'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 2,
+      "neutral": 4
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "CS_025",
+    "domain": "customer_support",
+    "text": "Account statement email ma send garna request kasari pathaune?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Digital Banking Inquiries",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/download_official_bank_statement_online/",
+    "context": "Asking how to trigger an official digital statement dispatch for visa/audit purposes.",
+    "linguistic_notes": "Financial administrative term 'account statement email ma send'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 6
+    },
+    "agreement_ratio": "6/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "FORMAL_001",
+    "domain": "formal_civic",
+    "text": "Rastriya Parichayapatra (NID) biometric verification ko lagi k k documents submit garna parcha hola?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/nid_registration_documents_required/",
+    "context": "Citizen asking for exact documentation prerequisites before queuing up at ward/DAO.",
+    "linguistic_notes": "Institutional title 'Rastriya Parichayapatra' with 'documents submit garna parcha'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 6
+    },
+    "agreement_ratio": "6/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "FORMAL_002",
+    "domain": "formal_civic",
+    "text": "Ward office ko online portal ma tax payment verify bhayeko official receipt print garna sakiyo.",
+    "sentiment": "neutral",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/kathmandu_ward_online_tax_experience/",
+    "context": "Citizen surprised by a smooth and working municipal online property tax portal.",
+    "linguistic_notes": "Civic milestone 'tax payment verify bhayeko official receipt print'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 1,
+      "neutral": 5
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "FORMAL_003",
+    "domain": "formal_civic",
+    "text": "Server down bhayera aaja din bhari kunai pani sarkari kaam huna sakena, ekdum frustrating thyo.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/government_servers_down_again/",
+    "context": "Rant about wasting a full working day in queues because government IT infrastructure crashed.",
+    "linguistic_notes": "Bureaucratic standstill 'sarkari kaam huna sakena' with 'frustrating'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 5,
+      "neutral": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "FORMAL_004",
+    "domain": "formal_civic",
+    "text": "Driving license renew garne online date kaile khulcha hola janakari paam na.",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "DOTM Nepal Discussions / r/Nepal",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/dotm_license_renewal_slot_booking/",
+    "context": "Inquiring about quota releases for online driving license renewal slots.",
+    "linguistic_notes": "Polite civil request 'janakari paam na' (please provide information).",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 6
+    },
+    "agreement_ratio": "6/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "FORMAL_005",
+    "domain": "formal_civic",
+    "text": "Nagarikta ma spelling mistake bhako le NID ma mismatch dekhayo, correction process k ho?",
+    "sentiment": "neutral",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/citizenship_name_mismatch_nid_fix/",
+    "context": "Distressed citizen facing data inconsistency between citizenship card and digital NID database.",
+    "linguistic_notes": "Discrepancy terminology 'spelling mistake bhako le mismatch dekhayo'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "negative": 1,
+      "neutral": 5
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "FORMAL_006",
+    "domain": "formal_civic",
+    "text": "Smart driving license print bhayera auna 2 barsa lagyo, kasto slow administration ho.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/two_years_waiting_for_smart_license/",
+    "context": "Severe grievance over multi-year backlog in physical PVC driving license printing.",
+    "linguistic_notes": "Severe temporal backlog '2 barsa lagyo' with 'kasto slow administration ho'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 4,
+      "neutral": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "FORMAL_007",
+    "domain": "formal_civic",
+    "text": "Passport department ma e-passport verification ekdum systematically organize gareko raixa, line fast thyo.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/tripureshwor_passport_office_experience/",
+    "context": "Commending efficient crowd management at the Department of Passports in Tripureshwor.",
+    "linguistic_notes": "Praise for civil efficiency 'systematically organize gareko raixa'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 3,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "FORMAL_008",
+    "domain": "formal_civic",
+    "text": "TU ko transcript nikalna aaja pani token line ma 4 ghanta basnu paryo, digitize kaile garne?",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/tribhuvan_university_transcript_balkhu_line/",
+    "context": "Student complaining about archaic manual token lines at TU Examination Controller Office, Balkhu.",
+    "linguistic_notes": "Call for modernization 'digitize kaile garne?' with 'token line ma 4 ghanta'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 3,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "FORMAL_009",
+    "domain": "formal_civic",
+    "text": "Police clearance report online portal bata apply gareko 3 din mai verify bhayera download garna milyo.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/online_police_report_nepal_review/",
+    "context": "Applauding the Nepal Police online character certificate verification speed.",
+    "linguistic_notes": "E-governance success '3 din mai verify bhayera download garna milyo'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 3,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "FORMAL_010",
+    "domain": "formal_civic",
+    "text": "Online appointment date booking garda sabai slot 10 second mai full dekhaucha, error ho ki setting?",
+    "sentiment": "neutral",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/passport_slot_booking_bots_syndicate/",
+    "context": "Suspicion of bot scripts or middlemen capturing passport appointment slots instantly.",
+    "linguistic_notes": "Accusation of unfair advantage 'error ho ki setting?' with '10 second mai full'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 2,
+      "neutral": 4
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "FORMAL_011",
+    "domain": "formal_civic",
+    "text": "Nagarik App ma citizenship ra license details link bhayo, aaba physical card boknu pardaina.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/technepal)",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/nagarik_app_traffic_verification_works/",
+    "context": "Celebrating successful integration of civic credentials on the official Nagarik App.",
+    "linguistic_notes": "Digital liberation 'aaba physical card boknu pardaina'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 3,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "FORMAL_012",
+    "domain": "formal_civic",
+    "text": "Marriage registration ko lagi online form kata bata bharna sakincha?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Municipal Portal Queries",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/civil_registration_ward_process/",
+    "context": "Couple asking for the direct URL to the government vital registration portal.",
+    "linguistic_notes": "Vital statistics query 'Marriage registration ko lagi online form'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "positive": 2,
+      "neutral": 4
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "FORMAL_013",
+    "domain": "formal_civic",
+    "text": "Malpot karyalaya ma aaja pani ghus bina kaam aagadi badhdaina, digitalization naam matra ko raixa.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/land_revenue_office_corruption_malpot/",
+    "context": "Citizen highlighting systemic bribery and inefficiency at local Land Revenue offices.",
+    "linguistic_notes": "Direct anti-corruption accusation 'ghus bina kaam aagadi badhdaina'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 3,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "FORMAL_014",
+    "domain": "formal_civic",
+    "text": "Voter ID card banauna ward office ma bihana kati baje dekhi token distribution huncha?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Election Commission Nepal Discussion",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/voter_id_registration_kathmandu/",
+    "context": "Asking about operating hours for municipal electoral roll registration.",
+    "linguistic_notes": "Timing query 'bihana kati baje dekhi token distribution huncha?'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 5,
+      "positive": 1
+    },
+    "agreement_ratio": "5/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "FORMAL_015",
+    "domain": "formal_civic",
+    "text": "Yatayat karyalaya ko trial track ma camera monitoring bhayeko le unfair fail garna paudaina aaba, ramro step.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/cctv_in_driving_license_trials/",
+    "context": "Applauding CCTV installation on motorcycle trial circuits reducing inspector bias.",
+    "linguistic_notes": "Policy endorsement 'unfair fail garna paudaina aaba, ramro step'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 3,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "FORMAL_016",
+    "domain": "formal_civic",
+    "text": "PAN card online generate garna Inland Revenue Department (IRD) ko server ekdum slow cha.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/technepal)",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/individual_pan_online_application_issues/",
+    "context": "Freelancer complaining about high latency on tax portal while generating a personal PAN.",
+    "linguistic_notes": "Tax compliance grievance 'PAN card online generate garna server slow'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 3,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "FORMAL_017",
+    "domain": "formal_civic",
+    "text": "Company registration online portal ma digital signature upload garna milena, error code 500 aauxa.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "OCR Nepal / r/technepal",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/office_of_company_registrar_portal_bug/",
+    "context": "Entrepreneur facing server-side HTTP 500 crashes while submitting incorporation papers.",
+    "linguistic_notes": "Technical error specification 'digital signature upload garna milena, error code 500'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 3,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "FORMAL_018",
+    "domain": "formal_civic",
+    "text": "Sarkari hospital ko OPD ticket online Nagarik App bata katera line basnu parena, great reform.",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/bir_hospital_online_opd_ticket/",
+    "context": "Patient commending Bir Hospital's electronic outpatient booking.",
+    "linguistic_notes": "Healthcare digitalization praise 'line basnu parena, great reform'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 3,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "FORMAL_019",
+    "domain": "formal_civic",
+    "text": "Foreign degree equivalence garna Sanothimi ma k k documents physically submit garnu parcha?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/curriculum_development_center_equivalence/",
+    "context": "Graduate asking for equivalence certification steps from CDC, Sanothimi.",
+    "linguistic_notes": "Academic certification inquiry 'Foreign degree equivalence garna'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 6
+    },
+    "agreement_ratio": "6/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "FORMAL_020",
+    "domain": "formal_civic",
+    "text": "Social Security Fund (SSF) claim claim portal ekdum complex cha, normal citizen le bujhnai sakdaina.",
+    "sentiment": "negative",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/Nepal)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/ssf_nepal_claim_process_nightmare/",
+    "context": "Criticism of poor UX and confusing bureaucracy on government welfare portals.",
+    "linguistic_notes": "Usability critique 'normal citizen le bujhnai sakdaina' (normal citizen can't understand).",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 3,
+      "neutral": 3
+    },
+    "agreement_ratio": "3/6",
+    "was_tie_adjudicated": true
+  },
+  {
+    "id": "FORMAL_021",
+    "domain": "formal_civic",
+    "text": "Birth certificate ma name change garna ward recommendation liyera DAO nai pugnu parne ho?",
+    "sentiment": "neutral",
+    "sub_intent": "inquiry",
+    "source_platform": "Civic Documentation Q&A",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/legal_name_amendment_in_birth_certificate/",
+    "context": "Asking whether District Administration Office (DAO) escalation is mandatory for name corrections.",
+    "linguistic_notes": "Jurisdictional question 'ward recommendation liyera DAO nai pugnu parne ho?'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 6
+    },
+    "agreement_ratio": "6/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "FORMAL_022",
+    "domain": "formal_civic",
+    "text": "Kathmandu Metropolitan City ko complain portal ma pothole report gareko 24 hours vitra patch garyo, impressive!",
+    "sentiment": "positive",
+    "sub_intent": "praise",
+    "source_platform": "Reddit (r/Nepal - KMC)",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/balen_kmc_grievance_portal_response/",
+    "context": "Citizen impressed by swift municipal road repair response following a mobile report.",
+    "linguistic_notes": "Municipal governance praise '24 hours vitra patch garyo, impressive!'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 4,
+      "neutral": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "FORMAL_023",
+    "domain": "formal_civic",
+    "text": "No Objection Certificate (NOC) online verification verify bhayeko SMS aayo, aaba print garna milcha.",
+    "sentiment": "neutral",
+    "sub_intent": "praise",
+    "source_platform": "Ministry of Education NOC Discussions",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/moe_noc_letter_online_application/",
+    "context": "Student expressing relief after receiving approval for overseas study NOC letter.",
+    "linguistic_notes": "Student milestone 'NOC online verification verify bhayeko SMS aayo'.",
+    "author_initial_label": "positive",
+    "annotator_votes": {
+      "positive": 2,
+      "neutral": 4
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "FORMAL_024",
+    "domain": "formal_civic",
+    "text": "Parliament building agadi ko protest le garda Maitighar route block cha, alternative bato linu hola.",
+    "sentiment": "neutral",
+    "sub_intent": "advice",
+    "source_platform": "Nepal Traffic Police Updates / Reddit",
+    "url_reference": "https://www.reddit.com/r/Nepal/comments/kathmandu_traffic_diversions_maitighar/",
+    "context": "Civic traffic bulletin advising motorists to detour around public demonstrations.",
+    "linguistic_notes": "Civic advisory 'alternative bato linu hola' with location 'Maitighar route'.",
+    "author_initial_label": "neutral",
+    "annotator_votes": {
+      "neutral": 4,
+      "positive": 2
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  },
+  {
+    "id": "FORMAL_025",
+    "domain": "formal_civic",
+    "text": "Government website haru kina .gov.np domain ma HTTPS SSL certificate renew nagari expired chodchan?",
+    "sentiment": "neutral",
+    "sub_intent": "complaint",
+    "source_platform": "Reddit (r/technepal)",
+    "url_reference": "https://www.reddit.com/r/technepal/comments/nepal_government_ssl_certificates_expired/",
+    "context": "Cybersecurity complaint calling out government portals displaying browser SSL security warnings.",
+    "linguistic_notes": "Technical critique 'HTTPS SSL certificate renew nagari expired chodchan'.",
+    "author_initial_label": "negative",
+    "annotator_votes": {
+      "negative": 2,
+      "neutral": 4
+    },
+    "agreement_ratio": "4/6",
+    "was_tie_adjudicated": false
+  }
+]

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use Neplish-Bench in your research, please cite it as below."
+title: "Neplish-Bench: A Diagnostic Pilot on Code-Mixed Romanized Nepali Sentiment Across Lightweight Language Models"
+authors:
+  - family-names: "Pathak"
+    given-names: "Sachin"
+    email: "sachinpathak.np@gmail.com"
+date-released: "2026-12"
+version: "0.1.0"
+repository-code: "https://github.com/sachinnpathakk/neplish-benchmark"
