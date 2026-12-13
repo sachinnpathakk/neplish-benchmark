@@ -1,7 +1,9 @@
 # Neplish-Bench: A Diagnostic Pilot on Code-Mixed Romanized Nepali Sentiment
 
-**Author:** Sachin Pathak (Independent Researcher, Kathmandu, Nepal)  
-**Repository:** https://github.com/sachinnpathakk/neplish-benchmark  
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25154310.svg)](https://doi.org/10.5281/zenodo.25154310)
+
+**Author:** Sachin Pathak (Independent Researcher, Kathmandu, Nepal)
+**Repository:** https://github.com/sachinnpathakk/neplish-benchmark
 **License:** Data under CC-BY-4.0; Code under MIT
 
 ## Overview
